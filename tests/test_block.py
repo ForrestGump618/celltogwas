@@ -274,3 +274,15 @@ def test_insufficient_chromosomes_or_residual_degrees_of_freedom():
         run(genes(n_chrom=4))
     with pytest.raises(ValueError, match="degrees of freedom"):
         run(genes(n_genes=5))
+
+
+def test_padded_aliases_do_not_create_extra_randomization_units():
+    data = genes(n_chrom=5)
+    labels = [f"chr{c:02d}" if i % 2 else str(c) for i, c in enumerate(data.chrom)]
+    mixed = data.assign(chrom=pd.Categorical(labels, categories=sorted(set(labels)) + ["unused"]))
+    plain, padded = run(data), run(mixed)
+    assert padded.diagnostics["n_configurations"] == 32
+    pd.testing.assert_frame_equal(plain.blocks, padded.blocks)
+    pd.testing.assert_frame_equal(plain.table, padded.table)
+    with pytest.raises(ValueError, match="At least 5"):
+        run(mixed[data.chrom < 5])

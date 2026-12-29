@@ -50,7 +50,10 @@ def _prepare(genes, cells, covars):
     if frame.gene.isna().any():
         raise ValueError("Missing gene identifiers.")
     frame["gene"] = frame.gene.astype(str).str.strip()
-    frame["chrom"] = frame.chrom.map(normalize_chromosome)
+    # A padded numeric alias is the same randomization unit, even in a
+    # categorical column. Materialize labels to drop unused categories.
+    chrom = frame.chrom.astype(object).map(normalize_chromosome)
+    frame["chrom"] = chrom.str.replace(r"^0+(?=[0-9]+$)", "", regex=True)
     if frame.gene.duplicated().any() or frame.gene.eq("").any() or frame.chrom.eq("").any():
         raise ValueError("Expected unique gene identifiers and nonempty chromosomes.")
     numeric = columns[2:]
