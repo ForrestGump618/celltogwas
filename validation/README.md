@@ -1,5 +1,9 @@
 # External validation
 
+For the separate donor-resampling and empirical-LD benchmark using measured
+genotypes and paired MAGMA runs, see the [simulation protocol](../docs/GENOTYPE_BENCHMARK.md).
+The simulator accepts local inputs and keeps the genotype subset in its working directory.
+
 This directory contains the reproducible, real-data validation reported for
 celltogwas 1.0. The pipeline uses:
 
