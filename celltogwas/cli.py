@@ -15,6 +15,7 @@ import pandas as pd
 
 from ._version import __version__
 from .adaptive import run_adaptive_gene_enrichment
+from .block import run_block_gene_enrichment
 from .exceptions import CellToGWASError
 from .io import (
     file_sha256,
@@ -138,10 +139,29 @@ def build_parser() -> argparse.ArgumentParser:
         default=10_000,
         help="Rows used for optional GWAS validation.",
     )
-    adaptive = subparsers.add_parser(
-        "adaptive-gene",
-        help="Selection-adjusted multiscale gene-program enrichment (experimental).",
-    )
+    for name, help_text in [
+        ("adaptive-gene", "Selection-adjusted multiscale gene-program enrichment (experimental)."),
+        ("block-gene", "Chromosome sign randomization, effects and influence diagnostics."),
+    ]:
+        gene_parser = subparsers.add_parser(name, help=help_text)
+        _add_gene_arguments(gene_parser)
+        if name == "block-gene":
+            gene_parser.add_argument(
+                "--exact-p",
+                action="store_true",
+                help="Count all chromosome signs for P, up to 26 chromosomes. CIs use --permutations.",
+            )
+            gene_parser.add_argument(
+                "--correlation-bp",
+                type=float,
+                help="Optional working correlation decay scale in bp.",
+            )
+            gene_parser.add_argument("--blocks-output", help="Per-chromosome score contributions.")
+            gene_parser.set_defaults(permutations=19_999)
+    return parser
+
+
+def _add_gene_arguments(adaptive):
     adaptive.add_argument(
         "--genes", required=True, help="Gene table: gene,chrom,pos,z and cell weights."
     )
@@ -152,7 +172,6 @@ def build_parser() -> argparse.ArgumentParser:
     adaptive.add_argument("--output", required=True)
     adaptive.add_argument("--components-output")
     adaptive.add_argument("--report")
-    return parser
 
 
 def _add_linker_arguments(
@@ -461,22 +480,34 @@ def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
     try:
-        if args.command == "adaptive-gene":
-            result = run_adaptive_gene_enrichment(
+        if args.command in {"adaptive-gene", "block-gene"}:
+            runner = (
+                run_block_gene_enrichment
+                if args.command == "block-gene"
+                else run_adaptive_gene_enrichment
+            )
+            result = runner(
                 read_table(args.genes),
                 cell_types=args.cell_types,
                 covariates=args.covariates,
                 n_permutations=args.permutations,
                 random_state=args.seed,
+                **(
+                    {"exact_p": args.exact_p, "correlation_bp": args.correlation_bp}
+                    if args.command == "block-gene"
+                    else {}
+                ),
             )
             write_table(result.table, args.output)
             if args.components_output:
                 write_table(result.components, args.components_output)
+            if args.command == "block-gene" and args.blocks_output:
+                write_table(result.blocks, args.blocks_output)
             if args.report:
                 write_json(
                     {
                         "version": __version__,
-                        "command": "adaptive-gene",
+                        "command": args.command,
                         "input_sha256": file_sha256(args.genes),
                         "runtime": _runtime_payload(),
                         **result.diagnostics,

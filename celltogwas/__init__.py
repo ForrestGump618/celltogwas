@@ -7,6 +7,7 @@ spatial permutation enrichment.
 
 from ._version import __version__
 from .adaptive import AdaptiveResult, calibrate_adaptive, run_adaptive_gene_enrichment
+from .block import BlockResult, run_block_gene_enrichment
 from .enrichment import (
     EnrichmentResult,
     benjamini_hochberg,
@@ -57,6 +58,7 @@ from .specificity import (
 __all__ = [
     "AdaptiveResult",
     "AnnotationError",
+    "BlockResult",
     "CellToGWASError",
     "EnrichmentError",
     "EnrichmentResult",
@@ -87,6 +89,7 @@ __all__ = [
     "read_table",
     "run_enrichment",
     "run_adaptive_gene_enrichment",
+    "run_block_gene_enrichment",
     "run_enrichment_by_chromosome",
     "specificity_matrix",
     "specificity_summary",

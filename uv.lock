@@ -32,7 +32,7 @@ wheels = [
 
 [[package]]
 name = "celltogwas"
-version = "1.0.0"
+version = "1.2.0a1"
 source = { editable = "." }
 dependencies = [
     { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
