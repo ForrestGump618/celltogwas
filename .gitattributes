@@ -5,3 +5,4 @@
 # Generated SVG paths and TSV empty fields legitimately end with whitespace.
 docs/figures/*.svg -whitespace
 validation/results/*.tsv -whitespace
+validation/results/block/**/*.tsv -whitespace

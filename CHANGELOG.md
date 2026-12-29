@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0a1 (research branch)
+
+- Chromosome-local SVD adjustment, exact sign counts, optional distance
+  and MAGMA working covariance, marginal slope inversion and influence checks.
+- Pairwise logistic ranking with family-level holdout, separate from inference.
+- Paired simulations, public 74-trait comparison and matched MAGMA and seismic runs.
+- Existing SNP mapping, circular enrichment and adaptive APIs retained.
+
 ## 1.1.0a1
 
 - Experimental continuous/multiscale gene enrichment with SVD nuisance adjustment,

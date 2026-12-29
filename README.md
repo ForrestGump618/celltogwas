@@ -3,6 +3,27 @@
 Regulatory-aware mapping and exploratory enrichment of GWAS loci across cell
 types.
 
+## Experimental 1.2.0a1
+
+Use `block-gene` to test chromosome-wide directional enrichment and
+`rank-gene` for exploratory prioritization. These commands use separate
+estimands. Read the [assumptions, algorithms and reproduction steps](docs/BLOCK.md)
+and the [Chinese benchmark report](docs/BLOCK_RESULTS.zh-CN.md) first.
+
+```sh
+celltogwas block-gene --genes genes.tsv --cell-types A B --covariates log_length \
+  --exact-p --permutations 19999 --output tests.tsv --report run.json \
+  --blocks-output chromosomes.tsv --components-output kernels.tsv
+celltogwas rank-gene --model ranker.json --genes genes.tsv --cell-types A B \
+  --covariates log_length --output priorities.tsv
+```
+
+The input columns are gene, chrom, pos, z, each named program and any
+covariates. Use a complete measured background with nonnegative program
+weights. Optionally supply a matched 1.10 gene-correlation file via
+`--magma-raw` or a fixed working scale via `--correlation-bp 100000`.
+The ranking model JSON is created by `validation.evaluate_ranking`.
+
 **Experimental 1.1.0a1:** continuous gene programs, dense/sparse evidence kernels,
 SVD nuisance adjustment, FFT shared circular randomizations and selection-adjusted
 adaptive minP tests. See [the mathematical specification](docs/ADAPTIVE.md) and

@@ -1,0 +1,12 @@
+{
+  "n": 10000,
+  "seed": 51337711,
+  "primary": "A and Holm family",
+  "exact_p": true,
+  "alpha": 0.05,
+  "scenario": "null_iid",
+  "criterion": "each Wilson 95% upper limit <= .075",
+  "purpose": "fixed post hoc diagnostic after second IID batch missed tolerance",
+  "runner_sha256": "71ff530abd03dfc7a1e91e20f68f68213f5705ef7d85fe185009fe14913f1e89",
+  "block_sha256": "259d962736526af50a17d8984c9bca30d17f5707855d0d888f17782b01a7c3bc"
+}

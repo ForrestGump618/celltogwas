@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    20261230,
+    5910043
+  ],
+  "paired_replicates": 24000,
+  "rosters": {
+    "exact": 3996,
+    "seismic": 100,
+    "breast": 256,
+    "ref_final": 256
+  },
+  "folds": 11,
+  "pooled_gate": {
+    "block": true,
+    "distance": true,
+    "adaptive": false
+  }
+}

@@ -7,3 +7,4 @@ recursive-include tests *.py
 recursive-include validation *.py *.md *.json
 recursive-include docs *.png *.svg
 recursive-include validation *.tsv
+recursive-include validation *.R
