@@ -58,6 +58,17 @@ def test_rank_cli_model_and_validation(tmp_path):
     assert list(table) == ["cell_type", "priority", "rank"]
     assert table.cell_type.iloc[0] == features.w1_dense.idxmax()
     assert json.loads(log.read_text())["training_families"] == ["train"]
+    terms = tmp_path / "terms.tsv"
+    assert main([args[0], "--equal-weights", *args[3:], "--contributions-output", str(terms)]) == 0
+    log_data = json.loads(log.read_text())
+    assert log_data["weighting"] == "equal" and log_data["model_sha256"] is None
+    assert log_data["training_families"] == []
+    parts = pd.read_csv(terms, sep="\t", index_col="cell_type")
+    result = pd.read_csv(out, sep="\t", index_col="cell_type")
+    assert parts.index.equals(result.index) and len(parts.columns) == 20
+    np.testing.assert_allclose(parts.sum(axis=1), result.priority, atol=1e-12)
+    z = (features - features.mean()) / features.std(ddof=0)
+    np.testing.assert_allclose(parts.loc[features.index], z.fillna(0) / 20, atol=1e-10)
     for bad in ({}, {"schema": "unknown"}, {"schema": "celltogwas-priority-v1", "model": {}}):
         model.write_text(json.dumps(bad))
         assert main(args) == 2

@@ -78,12 +78,32 @@ class ProgramRanker:
     coefficients: tuple[float, ...]
     training_families: tuple[str, ...]
 
-    def score(self, table: pd.DataFrame) -> pd.Series:
+    @classmethod
+    def equal_weights(cls, features: Sequence[str]) -> ProgramRanker:
+        """Use the mean of standardized features without any training labels."""
+        names = tuple(features)
+        if not names or len(set(names)) != len(names) or isinstance(features, str):
+            raise ValueError("Expected distinct feature names.")
+        return cls(names, (1.0 / len(names),) * len(names), ())
+
+    def _inputs(self, table: pd.DataFrame) -> tuple[np.ndarray, np.ndarray]:
         if set(table.columns) != set(self.features):
             raise ValueError("Feature schema mismatch.")
-        if table.columns.has_duplicates:
+        if table.columns.has_duplicates or len(self.features) != len(table.columns):
             raise ValueError("Duplicate features.")
-        value = _standardize(table[list(self.features)]) @ np.asarray(self.coefficients)
+        beta = np.asarray(self.coefficients, dtype=float)
+        if beta.shape != (len(self.features),) or not np.isfinite(beta).all():
+            raise ValueError("Invalid ranker coefficients.")
+        return _standardize(table[list(self.features)]), beta
+
+    def contributions(self, table: pd.DataFrame) -> pd.DataFrame:
+        """Return additive score terms in model order for this panel."""
+        x, beta = self._inputs(table)
+        return pd.DataFrame(x * beta, index=table.index, columns=self.features)
+
+    def score(self, table: pd.DataFrame) -> pd.Series:
+        x, beta = self._inputs(table)
+        value = x @ beta
         return pd.Series(value, index=table.index, name="priority")
 
 

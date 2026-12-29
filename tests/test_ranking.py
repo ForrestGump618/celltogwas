@@ -4,7 +4,29 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from celltogwas.ranking import fit_program_ranker, program_features
+from celltogwas.ranking import ProgramRanker, fit_program_ranker, program_features
+
+
+def test_training_free_explanations_include_inactive_features():
+    table = pd.DataFrame({"a": [1, 2, 7], "b": [0, 0, 0], "c": [0, -2, -3]})
+    model = ProgramRanker.equal_weights(list(table))
+    z = (table - table.mean()) / table.std(ddof=0)
+    np.testing.assert_allclose(model.score(table), z.fillna(0).mean(axis=1))
+    terms = model.contributions(table.iloc[:, ::-1])
+    assert terms.b.eq(0).all()
+    np.testing.assert_allclose(terms.sum(axis=1), model.score(table))
+
+
+@pytest.mark.parametrize("names", [[], ["a", "a"], "abc"])
+def test_equal_weights_schema(names):
+    with pytest.raises(ValueError):
+        ProgramRanker.equal_weights(names)
+
+
+@pytest.mark.parametrize("coef", [(1,), (1, np.nan), ((1,), (2,))])
+def test_bad_score_shape(coef):
+    with pytest.raises(ValueError, match="coefficients"):
+        ProgramRanker(("a", "b"), coef, ()).score(pd.DataFrame({"a": [1, 2], "b": [1, 2]}))
 
 
 def genes():

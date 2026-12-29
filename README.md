@@ -16,6 +16,8 @@ celltogwas block-gene --genes genes.tsv --cell-types A B --covariates log_length
   --blocks-output chromosomes.tsv --components-output kernels.tsv
 celltogwas rank-gene --model ranker.json --genes genes.tsv --cell-types A B \
   --covariates log_length --output priorities.tsv
+celltogwas rank-gene --equal-weights --genes genes.tsv --cell-types A B \
+  --covariates log_length --output mean.tsv --contributions-output terms.tsv
 ```
 
 The input columns are gene, chrom, pos, z, each named program and any

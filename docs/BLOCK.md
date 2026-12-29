@@ -135,6 +135,14 @@ cross-validation on all 38 anchored traits. Evaluate new traits with disjoint
 data and compatible specificity definitions. Do not use that model to assess
 training performance or to select unadjusted tests.
 
+Use `--equal-weights` instead of `--model` for a training-free comparator.
+It averages the 20 within-trait standardized columns (population SD, constant
+columns contribute zero). An optional `--contributions-output terms.tsv` works
+with either mode. The terms sum to each priority, up to rounding. They are
+correlated descriptors, so they do not quantify independent biological effects.
+Both modes depend on the complete cell roster. Equal weighting was added after
+inspecting this benchmark. Evaluate on fresh traits before choosing by accuracy.
+
 ## Reproduction
 
 Run from the source root with one BLAS thread per worker. Use Linux shell

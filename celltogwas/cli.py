@@ -164,16 +164,19 @@ def build_parser() -> argparse.ArgumentParser:
             gene_parser.add_argument("--blocks-output", help="Per-chromosome score contributions.")
             gene_parser.set_defaults(permutations=19_999)
     priority = subparsers.add_parser(
-        "rank-gene", help="Rank cells using a fitted model. No P values."
+        "rank-gene", help="Rank cells by equal weights or a fitted model. No P values."
     )
     priority.add_argument("--genes", required=True)
     priority.add_argument("--cell-types", required=True, nargs="+")
     priority.add_argument("--covariates", nargs="+", default=[])
     priority.add_argument("--output", required=True)
     priority.add_argument("--report")
-    priority.add_argument(
-        "--model", required=True, help="ProgramRanker JSON from validation.evaluate_ranking."
+    priority.add_argument("--contributions-output", help="Additive terms per cell and feature.")
+    choice = priority.add_mutually_exclusive_group(required=True)
+    choice.add_argument(
+        "--equal-weights", action="store_true", help="Average standardized features."
     )
+    choice.add_argument("--model", help="ProgramRanker JSON from validation.evaluate_ranking.")
     return parser
 
 
@@ -497,32 +500,34 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         if args.command == "rank-gene":
-            model_path = Path(args.model)
-            payload = json.loads(model_path.read_text(encoding="utf-8"))
-            try:
-                if payload["schema"] != "celltogwas-priority-v1":
-                    raise ValueError("Unsupported ranker schema.")
-                model = ProgramRanker(**payload["model"])
-                if (
-                    len(model.features) != len(model.coefficients)
-                    or not np.isfinite(np.asarray(model.coefficients, dtype=float)).all()
-                ):
-                    raise ValueError("Invalid ranker coefficients.")
-            except (KeyError, TypeError) as error:
-                raise ValueError("Malformed ranker file.") from error
             features = program_features(
                 read_table(args.genes), cell_types=args.cell_types, covariates=args.covariates
             )
+            if args.equal_weights:
+                model = ProgramRanker.equal_weights(list(features.columns))
+            else:
+                payload = json.loads(Path(args.model).read_text(encoding="utf-8"))
+                try:
+                    if payload["schema"] != "celltogwas-priority-v1":
+                        raise ValueError("Unsupported ranker schema.")
+                    model = ProgramRanker(**payload["model"])
+                except (KeyError, TypeError) as error:
+                    raise ValueError("Malformed ranker file.") from error
             priority = model.score(features).sort_values(ascending=False, kind="stable")
             table = priority.to_frame()
             table["rank"] = priority.rank(ascending=False)
             write_table(table.reset_index(), args.output)
+            if args.contributions_output:
+                terms = model.contributions(features).loc[priority.index]
+                write_table(terms.reset_index(), args.contributions_output)
             if args.report:
                 write_json(
                     {
                         "version": __version__,
                         "command": args.command,
-                        "model_sha256": file_sha256(model_path),
+                        "model_sha256": file_sha256(args.model) if args.model else None,
+                        "weighting": "equal" if args.equal_weights else "fitted",
+                        "features": list(model.features),
                         "input_sha256": file_sha256(args.genes),
                         "runtime": _runtime_payload(),
                         "cell_types": args.cell_types,
