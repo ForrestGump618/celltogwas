@@ -1,0 +1,43 @@
+trait	cell_type	method	scope	p	evidence	rank	holm	by	n_adjust	basis	p_type
+Overall	NormalEpi	CellToGWAS	primary	0.0009036064148	-0.0009036064148	1	0.04789113998	0.1116284829	54	ascending_p	method-specific
+TNBC	NormalEpi	CellToGWAS	primary	0.01422405243	-0.01422405243	1	0.7254266739	0.8785956844	54	ascending_p	method-specific
+LumA	NormalEpi	CellToGWAS	primary	0.0006120204926	-0.0006120204926	1	0.0330491066	0.1116284829	54	ascending_p	method-specific
+LumB	NormalEpi	CellToGWAS	primary	0.06623077393	-0.06623077393	1	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	CellToGWAS	primary	0.05834841728	-0.05834841728	1	1	1	54	ascending_p	method-specific
+HER2	Malignant	CellToGWAS	primary	0.08284568787	-0.08284568787	1	1	1	54	ascending_p	method-specific
+Overall	NormalEpi	MAGMA	primary	0.0019836	-0.0019836	1	0.1051308	0.2450472407	54	ascending_p	method-specific
+TNBC	NormalEpi	MAGMA	primary	0.011016	-0.011016	1	0.572832	0.9072529419	54	ascending_p	method-specific
+LumA	NormalEpi	MAGMA	primary	0.0013517	-0.0013517	1	0.0729918	0.2450472407	54	ascending_p	method-specific
+LumB	Malignant	MAGMA	primary	0.23097	-0.23097	1	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	MAGMA	primary	0.19926	-0.19926	1	1	1	54	ascending_p	method-specific
+HER2	Malignant	MAGMA	primary	0.016025	-0.016025	1	0.817275	0.9898371728	54	ascending_p	method-specific
+Overall	NormalEpi	S-LDSC	primary	0.0004652350307	-0.0004652350307	1	0.02465745663	0.0574735635	54	ascending_p	method-specific
+TNBC	B	S-LDSC	primary	0.01108963823	-0.01108963823	1	0.5544819117	0.4791869817	54	ascending_p	method-specific
+LumA	NormalEpi	S-LDSC	primary	6.151628643e-05	-6.151628643e-05	1	0.003321879467	0.01519902828	54	ascending_p	method-specific
+LumB	NormalEpi	S-LDSC	primary	0.01357617221	-0.01357617221	1	0.6516562661	0.4791869817	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	S-LDSC	primary	0.001889765516	-0.001889765516	1	0.09826780683	0.1556368304	54	ascending_p	method-specific
+HER2	Malignant	S-LDSC	primary	0.0325562818	-0.0325562818	1	1	0.8937540075	54	ascending_p	method-specific
+Overall	NormalEpi	CELLECT-LDSC	primary	0.0001085501204	-0.0001085501204	1	0.005753156382	0.01340991505	54	ascending_p	method-specific
+TNBC	NormalEpi	CELLECT-LDSC	primary	0.004595652856	-0.004595652856	1	0.2251869899	0.1846807426	54	ascending_p	method-specific
+LumA	NormalEpi	CELLECT-LDSC	primary	5.498894309e-06	-5.498894309e-06	1	0.0002969402927	0.00135862964	54	ascending_p	method-specific
+LumB	NormalEpi	CELLECT-LDSC	primary	0.002447162788	-0.002447162788	1	0.1248053022	0.1435061468	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	CELLECT-LDSC	primary	0.00290412159	-0.00290412159	1	0.1452060795	0.1435061468	54	ascending_p	method-specific
+HER2	NormalEpi	CELLECT-LDSC	primary	0.03599846255	-0.03599846255	1	1	0.8894256822	54	ascending_p	method-specific
+Overall	NormalEpi	scDRS	primary	0.003996003996	0.7843351741	1	0.2077922078	0.3291018865	54	score	matched-control donor tail
+TNBC	NormalEpi	scDRS	primary	0.02497502497	0.570277119	1	1	1	54	score	matched-control donor tail
+LumA	NormalEpi	scDRS	primary	0.001998001998	1.028935991	1	0.1058941059	0.2468264148	54	score	matched-control donor tail
+LumB	NormalEpi	scDRS	primary	0.08591408591	0.4051802982	1	1	1	54	score	matched-control donor tail
+LumB_HER2neg	Fibroblast	scDRS	primary	0.04095904096	0.6893696071	1	1	1	54	score	matched-control donor tail
+HER2	Malignant	scDRS	primary	0.2067932068	0.1815176969	1	1	1	54	score	matched-control donor tail
+Overall	B	RolyPoly	primary	0.04773435497	-0.04773435497	1	1	1	54	ascending_p	method-specific
+TNBC	B	RolyPoly	primary	0.1120712729	-0.1120712729	1	1	1	54	ascending_p	method-specific
+LumA	Plasma	RolyPoly	primary	0.06281485915	-0.06281485915	1	1	1	54	ascending_p	method-specific
+LumB	Plasma	RolyPoly	primary	0.06450492591	-0.06450492591	1	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	RolyPoly	primary	0.01109601398	-0.01109601398	1	0.5991847549	1	54	ascending_p	method-specific
+HER2	Malignant	RolyPoly	primary	0.05466476465	-0.05466476465	1	1	1	54	ascending_p	method-specific
+Overall	NormalEpi	EPIC	primary	0.005615969468	-0.005615969468	1	0.2976463818	0.5815711854	54	ascending_p	method-specific
+TNBC	NormalEpi	EPIC	primary	0.03972237026	-0.03972237026	1	1	1	54	ascending_p	method-specific
+LumA	Malignant	EPIC	primary	0.00548520122	-0.00548520122	1	0.2962008659	0.5815711854	54	ascending_p	method-specific
+LumB	NormalEpi	EPIC	primary	0.02135924772	-0.02135924772	1	1	0.8795497607	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	EPIC	primary	0.01100063299	-0.01100063299	1	0.5610322823	0.5815711854	54	ascending_p	method-specific
+HER2	Malignant	EPIC	primary	0.03645982476	-0.03645982476	1	1	1	54	ascending_p	method-specific

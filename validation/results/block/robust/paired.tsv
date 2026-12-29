@@ -1,0 +1,13 @@
+metric	reference	learned_minus_reference	families_better	families_tied	families_worse	min_after_deletion	max_after_deletion	min_if_drop	max_if_drop	n_positive_after_deletion	extreme_sign_patterns	all_sign_patterns	two_sided_p	holm4
+top1	ols	0.0554112554112554	3	7	1	0.0276190476190476	0.080952380952381	erythroid | vascular	immune	11	768	2048	0.375	0.75
+top1	adaptive	0.173160173160173	4	6	1	0.0904761904761905	0.204761904761905	lymphocyte	neuronal	11	256	2048	0.125	0.375
+top1	block	0.177489177489178	5	6	0	0.0952380952380952	0.195238095238095	pigment	adipose | immune | lymphocyte | monocyte | platelet | vascular	11				
+top1	distance	0.246753246753247	6	5	0	0.171428571428571	0.271428571428571	pigment	adipose | immune | lymphocyte | monocyte | platelet	11				
+top1	spearman	0.216883116883117	5	6	0	0.138571428571429	0.238571428571429	pigment	adipose | erythroid | lymphocyte | monocyte | neuronal | platelet	11				
+top1	equal20	-0.00909090909090909	0	10	1	-0.01	0	adipose | erythroid | glycaemic | hepatic | lymphocyte | monocyte | neuronal | pigment | platelet | vascular	immune	0				
+pair_win	ols	0.00192052287335306	3	7	1	-0.000451527403414196	0.00346257516068837	vascular	immune	10	1280	2048	0.625	0.75
+pair_win	adaptive	0.00830544621859827	6	3	2	0.00521442221300712	0.0098609908404581	lymphocyte	immune	11	144	2048	0.0703125	0.28125
+pair_win	block	0.0167302453989468	8	2	1	0.0108561001275208	0.0194532699388415	pigment	immune	11				
+pair_win	distance	0.0149894869589653	8	2	1	0.00894126584354109	0.0179384356548618	pigment	immune	11				
+pair_win	spearman	0.0241139395195999	4	6	1	0.0164624403897989	0.0275753334715599	glycaemic	immune	11				
+pair_win	equal20	-0.0007004662004662	0	9	2	-0.000770512820512821	-0.000320512820512821	adipose | erythroid | glycaemic | hepatic | lymphocyte | monocyte | neuronal | pigment | platelet	immune	0				

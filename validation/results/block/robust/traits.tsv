@@ -1,0 +1,305 @@
+family	code	method	n_anchors	n_tied_first	top1	pair_win	anchor_rank	best_cells
+neuronal	ADHD	learned	1	1	1	1	1	neuronal cells
+neuronal	ADHD	ols	1	1	1	1	1	neuronal cells
+neuronal	ADHD	block	1	1	0	0.943396226415094	4	pigment cells
+neuronal	ADHD	distance	1	1	0	0.943396226415094	4	pigment cells
+neuronal	ADHD	adaptive	1	1	1	1	1	neuronal cells
+neuronal	ADHD	spearman	1	1	1	1	1	neuronal cells
+neuronal	ADHD	equal20	1	1	1	1	1	neuronal cells
+neuronal	ADHD	no_anchor_overlap	1	1	1	1	1	neuronal cells
+immune	AIT	learned	4	1	1	0.94	5.5	t-cells
+immune	AIT	ols	4	1	1	0.96	4.5	t-cells
+immune	AIT	block	4	1	1	0.95	5	t-cells
+immune	AIT	distance	4	1	0	0.935	5.75	basophils
+immune	AIT	adaptive	4	1	1	0.965	4.25	t-cells
+immune	AIT	spearman	4	1	1	0.935	5.75	t-cells
+immune	AIT	equal20	4	1	1	0.935	5.75	t-cells
+immune	AIT	no_anchor_overlap	4	1	1	0.945	5.25	t-cells
+hepatic	ALT	learned	1	1	1	1	1	hepatocytes
+hepatic	ALT	ols	1	1	1	1	1	hepatocytes
+hepatic	ALT	block	1	1	1	1	1	hepatocytes
+hepatic	ALT	distance	1	1	1	1	1	hepatocytes
+hepatic	ALT	adaptive	1	1	1	1	1	hepatocytes
+hepatic	ALT	spearman	1	1	1	1	1	hepatocytes
+hepatic	ALT	equal20	1	1	1	1	1	hepatocytes
+hepatic	ALT	no_anchor_overlap	1	1	1	1	1	hepatocytes
+neuronal	BP	learned	1	1	1	1	1	neuronal cells
+neuronal	BP	ols	1	1	1	1	1	neuronal cells
+neuronal	BP	block	1	1	1	1	1	neuronal cells
+neuronal	BP	distance	1	1	1	1	1	neuronal cells
+neuronal	BP	adaptive	1	1	1	1	1	neuronal cells
+neuronal	BP	spearman	1	1	1	1	1	neuronal cells
+neuronal	BP	equal20	1	1	1	1	1	neuronal cells
+neuronal	BP	no_anchor_overlap	1	1	1	1	1	neuronal cells
+immune	CD	learned	4	1	0	0.91	7	innate lymphoid cells
+immune	CD	ols	4	1	1	0.94	5.5	t-cells
+immune	CD	block	4	1	0	0.93	6	neutrophils
+immune	CD	distance	4	1	0	0.94	5.5	basophils
+immune	CD	adaptive	4	2	0.5	0.9125	6.875	basophils | t-cells
+immune	CD	spearman	4	1	0	0.935	5.75	neutrophils
+immune	CD	equal20	4	1	0	0.92	6.5	neutrophils
+immune	CD	no_anchor_overlap	4	1	0	0.91	7	innate lymphoid cells
+immune	Celiac	learned	4	1	1	0.965	4.25	t-cells
+immune	Celiac	ols	4	1	0	0.965	4.25	nk-cells
+immune	Celiac	block	4	1	1	0.965	4.25	t-cells
+immune	Celiac	distance	4	1	1	0.975	3.75	t-cells
+immune	Celiac	adaptive	4	2	0.5	0.965	4.25	innate lymphoid cells | t-cells
+immune	Celiac	spearman	4	1	1	0.935	5.75	t-cells
+immune	Celiac	equal20	4	1	1	0.965	4.25	t-cells
+immune	Celiac	no_anchor_overlap	4	1	1	0.965	4.25	t-cells
+vascular	DBP	learned	2	1	1	0.990384615384615	2	smooth muscle cells
+vascular	DBP	ols	2	1	0	0.971153846153846	3	mural cells
+vascular	DBP	block	2	1	1	0.980769230769231	2.5	smooth muscle cells
+vascular	DBP	distance	2	1	0	0.961538461538462	3.5	myocytes
+vascular	DBP	adaptive	2	1	0	0.980769230769231	2.5	mural cells
+vascular	DBP	spearman	2	1	0	0.923076923076923	5.5	myocytes
+vascular	DBP	equal20	2	1	1	0.990384615384615	2	smooth muscle cells
+vascular	DBP	no_anchor_overlap	2	1	1	0.990384615384615	2	smooth muscle cells
+glycaemic	FG	learned	1	1	1	1	1	pancreatic islet cells
+glycaemic	FG	ols	1	1	1	1	1	pancreatic islet cells
+glycaemic	FG	block	1	1	1	1	1	pancreatic islet cells
+glycaemic	FG	distance	1	1	0	0.981132075471698	2	leydig cells
+glycaemic	FG	adaptive	1	1	1	1	1	pancreatic islet cells
+glycaemic	FG	spearman	1	1	0	0.905660377358491	6	alveolar cells
+glycaemic	FG	equal20	1	1	1	1	1	pancreatic islet cells
+glycaemic	FG	no_anchor_overlap	1	1	1	1	1	pancreatic islet cells
+glycaemic	Glucose	learned	1	1	1	1	1	pancreatic islet cells
+glycaemic	Glucose	ols	1	1	1	1	1	pancreatic islet cells
+glycaemic	Glucose	block	1	1	0	0.981132075471698	2	enteroendocrine cells
+glycaemic	Glucose	distance	1	1	1	1	1	pancreatic islet cells
+glycaemic	Glucose	adaptive	1	1	1	1	1	pancreatic islet cells
+glycaemic	Glucose	spearman	1	1	0	0.943396226415094	4	enteroendocrine cells
+glycaemic	Glucose	equal20	1	1	1	1	1	pancreatic islet cells
+glycaemic	Glucose	no_anchor_overlap	1	1	1	1	1	pancreatic islet cells
+hepatic	HDL	learned	1	1	1	1	1	hepatocytes
+hepatic	HDL	ols	1	1	0	0.981132075471698	2	adipocytes
+hepatic	HDL	block	1	1	1	1	1	hepatocytes
+hepatic	HDL	distance	1	1	0	0.981132075471698	2	adipocytes
+hepatic	HDL	adaptive	1	1	0	0.952830188679245	3.5	adipocytes
+hepatic	HDL	spearman	1	1	0	0.962264150943396	3	adipocytes
+hepatic	HDL	equal20	1	1	1	1	1	hepatocytes
+hepatic	HDL	no_anchor_overlap	1	1	1	1	1	hepatocytes
+vascular	HTN	learned	2	1	0	0.961538461538462	3.5	myocytes
+vascular	HTN	ols	2	1	0	0.942307692307692	4.5	mural cells
+vascular	HTN	block	2	1	0	0.951923076923077	4	myocytes
+vascular	HTN	distance	2	1	0	0.942307692307692	4.5	myocytes
+vascular	HTN	adaptive	2	1	0	0.942307692307692	4.5	myocytes
+vascular	HTN	spearman	2	1	0	0.913461538461538	6	myocytes
+vascular	HTN	equal20	2	1	0	0.971153846153846	3	renal nephron cells
+vascular	HTN	no_anchor_overlap	2	1	0	0.961538461538462	3.5	myocytes
+pigment	Hair color	learned	1	1	1	1	1	pigment cells
+pigment	Hair color	ols	1	1	1	1	1	pigment cells
+pigment	Hair color	block	1	1	0	0.924528301886792	5	luminal cells
+pigment	Hair color	distance	1	1	0	0.924528301886792	5	luminal cells
+pigment	Hair color	adaptive	1	1	1	1	1	pigment cells
+pigment	Hair color	spearman	1	1	0	0.905660377358491	6	basal cells
+pigment	Hair color	equal20	1	1	1	1	1	pigment cells
+pigment	Hair color	no_anchor_overlap	1	1	1	1	1	pigment cells
+immune	IBD	learned	4	1	0	0.905	7.25	innate lymphoid cells
+immune	IBD	ols	4	1	1	0.935	5.75	t-cells
+immune	IBD	block	4	1	0	0.935	5.75	neutrophils
+immune	IBD	distance	4	1	1	0.945	5.25	dendritic cells
+immune	IBD	adaptive	4	1	1	0.9375	5.625	t-cells
+immune	IBD	spearman	4	1	0	0.94	5.5	nk-cells
+immune	IBD	equal20	4	1	1	0.915	6.75	t-cells
+immune	IBD	no_anchor_overlap	4	1	0	0.905	7.25	innate lymphoid cells
+neuronal	Intel	learned	1	1	1	1	1	neuronal cells
+neuronal	Intel	ols	1	1	1	1	1	neuronal cells
+neuronal	Intel	block	1	1	1	1	1	neuronal cells
+neuronal	Intel	distance	1	1	1	1	1	neuronal cells
+neuronal	Intel	adaptive	1	1	1	1	1	neuronal cells
+neuronal	Intel	spearman	1	1	1	1	1	neuronal cells
+neuronal	Intel	equal20	1	1	1	1	1	neuronal cells
+neuronal	Intel	no_anchor_overlap	1	1	1	1	1	neuronal cells
+hepatic	LDL	learned	1	1	1	1	1	hepatocytes
+hepatic	LDL	ols	1	1	1	1	1	hepatocytes
+hepatic	LDL	block	1	1	1	1	1	hepatocytes
+hepatic	LDL	distance	1	1	1	1	1	hepatocytes
+hepatic	LDL	adaptive	1	1	1	1	1	hepatocytes
+hepatic	LDL	spearman	1	1	1	1	1	hepatocytes
+hepatic	LDL	equal20	1	1	1	1	1	hepatocytes
+hepatic	LDL	no_anchor_overlap	1	1	1	1	1	hepatocytes
+lymphocyte	LYM	learned	3	1	1	1	2	t-cells
+lymphocyte	LYM	ols	3	1	1	1	2	t-cells
+lymphocyte	LYM	block	3	1	1	0.993464052287582	2.33333333333333	t-cells
+lymphocyte	LYM	distance	3	1	1	0.986928104575163	2.66666666666667	t-cells
+lymphocyte	LYM	adaptive	3	1	0	0.96078431372549	4	basophils
+lymphocyte	LYM	spearman	3	1	1	1	2	t-cells
+lymphocyte	LYM	equal20	3	1	1	1	2	t-cells
+lymphocyte	LYM	no_anchor_overlap	3	1	1	0.993464052287582	2.33333333333333	t-cells
+erythroid	MCH	learned	1	1	1	1	1	erythrocytes
+erythroid	MCH	ols	1	1	1	1	1	erythrocytes
+erythroid	MCH	block	1	1	1	1	1	erythrocytes
+erythroid	MCH	distance	1	1	1	1	1	erythrocytes
+erythroid	MCH	adaptive	1	1	1	1	1	erythrocytes
+erythroid	MCH	spearman	1	1	1	1	1	erythrocytes
+erythroid	MCH	equal20	1	1	1	1	1	erythrocytes
+erythroid	MCH	no_anchor_overlap	1	1	1	1	1	erythrocytes
+neuronal	MDD	learned	1	1	1	1	1	neuronal cells
+neuronal	MDD	ols	1	1	1	1	1	neuronal cells
+neuronal	MDD	block	1	1	1	1	1	neuronal cells
+neuronal	MDD	distance	1	1	1	1	1	neuronal cells
+neuronal	MDD	adaptive	1	1	1	1	1	neuronal cells
+neuronal	MDD	spearman	1	1	1	1	1	neuronal cells
+neuronal	MDD	equal20	1	1	1	1	1	neuronal cells
+neuronal	MDD	no_anchor_overlap	1	1	1	1	1	neuronal cells
+monocyte	MONO	learned	1	1	0	0.981132075471698	2	neutrophils
+monocyte	MONO	ols	1	1	0	0.981132075471698	2	neutrophils
+monocyte	MONO	block	1	1	0	0.943396226415094	4	t-cells
+monocyte	MONO	distance	1	2	0	0.962264150943396	3	neutrophils | t-cells
+monocyte	MONO	adaptive	1	1	0	0.971698113207547	2.5	neutrophils
+monocyte	MONO	spearman	1	1	0	0.981132075471698	2	neutrophils
+monocyte	MONO	equal20	1	1	0	0.981132075471698	2	neutrophils
+monocyte	MONO	no_anchor_overlap	1	1	0	0.981132075471698	2	neutrophils
+immune	MS	learned	4	1	1	0.945	5.25	b-cells
+immune	MS	ols	4	1	1	0.95	5	t-cells
+immune	MS	block	4	1	0	0.94	5.5	neutrophils
+immune	MS	distance	4	1	0	0.94	5.5	neutrophils
+immune	MS	adaptive	4	1	0	0.93	6	neutrophils
+immune	MS	spearman	4	1	0	0.945	5.25	neutrophils
+immune	MS	equal20	4	1	1	0.955	4.75	b-cells
+immune	MS	no_anchor_overlap	4	1	1	0.945	5.25	b-cells
+immune	PBC	learned	4	1	1	0.97	4	b-cells
+immune	PBC	ols	4	1	1	0.97	4	b-cells
+immune	PBC	block	4	1	1	0.96	4.5	b-cells
+immune	PBC	distance	4	1	1	0.98	3.5	b-cells
+immune	PBC	adaptive	4	1	1	0.9625	4.375	b-cells
+immune	PBC	spearman	4	1	1	0.95	5	b-cells
+immune	PBC	equal20	4	1	1	0.97	4	b-cells
+immune	PBC	no_anchor_overlap	4	1	1	0.965	4.25	dendritic cells
+platelet	PLT	learned	2	1	1	1	1.5	platelets
+platelet	PLT	ols	2	1	1	1	1.5	platelets
+platelet	PLT	block	2	1	1	1	1.5	platelets
+platelet	PLT	distance	2	1	1	1	1.5	platelets
+platelet	PLT	adaptive	2	1	1	1	1.5	platelets
+platelet	PLT	spearman	2	1	1	1	1.5	megakaryocytes
+platelet	PLT	equal20	2	1	1	1	1.5	platelets
+platelet	PLT	no_anchor_overlap	2	1	1	1	1.5	platelets
+immune	RA	learned	4	1	1	0.945	5.25	b-cells
+immune	RA	ols	4	1	1	0.945	5.25	b-cells
+immune	RA	block	4	1	1	0.955	4.75	b-cells
+immune	RA	distance	4	1	1	0.95	5	b-cells
+immune	RA	adaptive	4	1	0	0.9375	5.625	innate lymphoid cells
+immune	RA	spearman	4	1	1	0.965	4.25	b-cells
+immune	RA	equal20	4	1	1	0.95	5	b-cells
+immune	RA	no_anchor_overlap	4	1	1	0.95	5	t-cells
+erythroid	RBC	learned	1	1	1	1	1	erythrocytes
+erythroid	RBC	ols	1	1	0	0.981132075471698	2	renal nephron cells
+erythroid	RBC	block	1	1	1	1	1	erythrocytes
+erythroid	RBC	distance	1	1	1	1	1	erythrocytes
+erythroid	RBC	adaptive	1	1	1	1	1	erythrocytes
+erythroid	RBC	spearman	1	1	1	1	1	erythrocytes
+erythroid	RBC	equal20	1	1	1	1	1	erythrocytes
+erythroid	RBC	no_anchor_overlap	1	1	1	1	1	erythrocytes
+erythroid	RDW	learned	1	1	1	1	1	erythrocytes
+erythroid	RDW	ols	1	1	1	1	1	erythrocytes
+erythroid	RDW	block	1	1	0	0.981132075471698	2	platelets
+erythroid	RDW	distance	1	1	0	0.981132075471698	2	platelets
+erythroid	RDW	adaptive	1	1	1	1	1	erythrocytes
+erythroid	RDW	spearman	1	1	1	1	1	erythrocytes
+erythroid	RDW	equal20	1	1	1	1	1	erythrocytes
+erythroid	RDW	no_anchor_overlap	1	1	1	1	1	erythrocytes
+neuronal	Reaction time	learned	1	1	1	1	1	neuronal cells
+neuronal	Reaction time	ols	1	1	1	1	1	neuronal cells
+neuronal	Reaction time	block	1	1	1	1	1	neuronal cells
+neuronal	Reaction time	distance	1	1	1	1	1	neuronal cells
+neuronal	Reaction time	adaptive	1	1	1	1	1	neuronal cells
+neuronal	Reaction time	spearman	1	1	1	1	1	neuronal cells
+neuronal	Reaction time	equal20	1	1	1	1	1	neuronal cells
+neuronal	Reaction time	no_anchor_overlap	1	1	1	1	1	neuronal cells
+vascular	SBP	learned	2	1	0	0.961538461538462	3.5	mural cells
+vascular	SBP	ols	2	1	0	0.923076923076923	5.5	mural cells
+vascular	SBP	block	2	1	0	0.875	8	mural cells
+vascular	SBP	distance	2	1	0	0.923076923076923	5.5	mural cells
+vascular	SBP	adaptive	2	2	0	0.903846153846154	6.5	adipocytes | myocytes
+vascular	SBP	spearman	2	1	0	0.875	8	mural cells
+vascular	SBP	equal20	2	1	0	0.961538461538462	3.5	mural cells
+vascular	SBP	no_anchor_overlap	2	1	0	0.961538461538462	3.5	mural cells
+neuronal	SCZ	learned	1	1	0	0.981132075471698	2	glial cells
+neuronal	SCZ	ols	1	1	0	0.981132075471698	2	glial cells
+neuronal	SCZ	block	1	1	0	0.962264150943396	3	enteroendocrine cells
+neuronal	SCZ	distance	1	1	0	0.981132075471698	2	glial cells
+neuronal	SCZ	adaptive	1	1	1	1	1	neuronal cells
+neuronal	SCZ	spearman	1	1	0	0.981132075471698	2	pituitary endocrine cells
+neuronal	SCZ	equal20	1	1	0	0.981132075471698	2	glial cells
+neuronal	SCZ	no_anchor_overlap	1	1	0	0.981132075471698	2	glial cells
+hepatic	SHBG	learned	1	1	1	1	1	hepatocytes
+hepatic	SHBG	ols	1	1	1	1	1	hepatocytes
+hepatic	SHBG	block	1	1	1	1	1	hepatocytes
+hepatic	SHBG	distance	1	1	0	0.981132075471698	2	b-cells
+hepatic	SHBG	adaptive	1	1	1	1	1	hepatocytes
+hepatic	SHBG	spearman	1	1	1	1	1	hepatocytes
+hepatic	SHBG	equal20	1	1	1	1	1	hepatocytes
+hepatic	SHBG	no_anchor_overlap	1	1	1	1	1	hepatocytes
+immune	SLE	learned	4	1	1	0.98	3.5	b-cells
+immune	SLE	ols	4	1	1	0.98	3.5	dendritic cells
+immune	SLE	block	4	1	1	0.97	4	dendritic cells
+immune	SLE	distance	4	1	1	0.975	3.75	b-cells
+immune	SLE	adaptive	4	1	1	0.98	3.5	b-cells
+immune	SLE	spearman	4	1	1	0.985	3.25	b-cells
+immune	SLE	equal20	4	1	1	0.98	3.5	b-cells
+immune	SLE	no_anchor_overlap	4	1	1	0.98	3.5	b-cells
+immune	T1D	learned	4	1	1	0.96	4.5	t-cells
+immune	T1D	ols	4	1	1	0.97	4	t-cells
+immune	T1D	block	4	1	1	0.97	4	dendritic cells
+immune	T1D	distance	4	1	1	0.96	4.5	dendritic cells
+immune	T1D	adaptive	4	1	1	0.97	4	t-cells
+immune	T1D	spearman	4	1	1	0.96	4.5	b-cells
+immune	T1D	equal20	4	1	1	0.97	4	t-cells
+immune	T1D	no_anchor_overlap	4	1	1	0.96	4.5	t-cells
+glycaemic	T2D	learned	1	1	0	0.981132075471698	2	renal nephron cells
+glycaemic	T2D	ols	1	1	0	0.981132075471698	2	renal nephron cells
+glycaemic	T2D	block	1	1	0	0.981132075471698	2	renal nephron cells
+glycaemic	T2D	distance	1	1	0	0.962264150943396	3	renal nephron cells
+glycaemic	T2D	adaptive	1	1	0	0.962264150943396	3	renal nephron cells
+glycaemic	T2D	spearman	1	1	0	0.830188679245283	10	adipocytes
+glycaemic	T2D	equal20	1	1	0	0.981132075471698	2	renal nephron cells
+glycaemic	T2D	no_anchor_overlap	1	1	0	0.981132075471698	2	renal nephron cells
+hepatic	TBIL	learned	1	1	1	1	1	hepatocytes
+hepatic	TBIL	ols	1	1	1	1	1	hepatocytes
+hepatic	TBIL	block	1	1	0	0.886792452830189	7	adipocytes
+hepatic	TBIL	distance	1	1	0	0.943396226415094	4	adipocytes
+hepatic	TBIL	adaptive	1	2	0.5	0.990566037735849	1.5	adipocytes | hepatocytes
+hepatic	TBIL	spearman	1	1	1	1	1	hepatocytes
+hepatic	TBIL	equal20	1	1	1	1	1	hepatocytes
+hepatic	TBIL	no_anchor_overlap	1	1	1	1	1	hepatocytes
+hepatic	TC	learned	1	1	1	1	1	hepatocytes
+hepatic	TC	ols	1	1	1	1	1	hepatocytes
+hepatic	TC	block	1	1	1	1	1	hepatocytes
+hepatic	TC	distance	1	1	0	0.981132075471698	2	b-cells
+hepatic	TC	adaptive	1	1	1	1	1	hepatocytes
+hepatic	TC	spearman	1	1	1	1	1	hepatocytes
+hepatic	TC	equal20	1	1	1	1	1	hepatocytes
+hepatic	TC	no_anchor_overlap	1	1	1	1	1	hepatocytes
+hepatic	TG	learned	1	1	1	1	1	hepatocytes
+hepatic	TG	ols	1	1	1	1	1	hepatocytes
+hepatic	TG	block	1	1	1	1	1	hepatocytes
+hepatic	TG	distance	1	1	1	1	1	hepatocytes
+hepatic	TG	adaptive	1	1	1	1	1	hepatocytes
+hepatic	TG	spearman	1	1	0	0.943396226415094	4	myocytes
+hepatic	TG	equal20	1	1	1	1	1	hepatocytes
+hepatic	TG	no_anchor_overlap	1	1	1	1	1	hepatocytes
+immune	UC	learned	4	1	0	0.875	8.75	innate lymphoid cells
+immune	UC	ols	4	1	1	0.915	6.75	t-cells
+immune	UC	block	4	1	1	0.925	6.25	t-cells
+immune	UC	distance	4	1	1	0.94	5.5	dendritic cells
+immune	UC	adaptive	4	1	1	0.9075	7.125	t-cells
+immune	UC	spearman	4	1	0	0.95	5	nk-cells
+immune	UC	equal20	4	1	0	0.88	8.5	innate lymphoid cells
+immune	UC	no_anchor_overlap	4	1	0	0.87	9	innate lymphoid cells
+neuronal	VNR	learned	1	1	1	1	1	neuronal cells
+neuronal	VNR	ols	1	1	1	1	1	neuronal cells
+neuronal	VNR	block	1	1	1	1	1	neuronal cells
+neuronal	VNR	distance	1	1	1	1	1	neuronal cells
+neuronal	VNR	adaptive	1	1	1	1	1	neuronal cells
+neuronal	VNR	spearman	1	1	1	1	1	neuronal cells
+neuronal	VNR	equal20	1	1	1	1	1	neuronal cells
+neuronal	VNR	no_anchor_overlap	1	1	1	1	1	neuronal cells
+adipose	WHR	learned	1	1	1	1	1	adipocytes
+adipose	WHR	ols	1	1	1	1	1	adipocytes
+adipose	WHR	block	1	1	1	1	1	adipocytes
+adipose	WHR	distance	1	1	1	1	1	adipocytes
+adipose	WHR	adaptive	1	2	0.5	0.990566037735849	1.5	adipocytes | stromal cells
+adipose	WHR	spearman	1	1	1	1	1	adipocytes
+adipose	WHR	equal20	1	1	1	1	1	adipocytes
+adipose	WHR	no_anchor_overlap	1	1	1	1	1	adipocytes

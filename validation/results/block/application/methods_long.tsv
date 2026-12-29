@@ -1,0 +1,505 @@
+trait	cell_type	method	scope	p	evidence	rank	holm	by	n_adjust	basis	p_type
+Overall	NormalEpi	CellToGWAS	primary	0.0009036064148	-0.0009036064148	1	0.04789113998	0.1116284829	54	ascending_p	method-specific
+Overall	Malignant	CellToGWAS	primary	0.02278518677	-0.02278518677	2	1	1	54	ascending_p	method-specific
+Overall	Perivascular	CellToGWAS	primary	0.2220823765	-0.2220823765	3	1	1	54	ascending_p	method-specific
+Overall	B	CellToGWAS	primary	0.3909020424	-0.3909020424	4	1	1	54	ascending_p	method-specific
+Overall	Plasma	CellToGWAS	primary	0.4017956257	-0.4017956257	5	1	1	54	ascending_p	method-specific
+Overall	Fibroblast	CellToGWAS	primary	0.6554203033	-0.6554203033	6	1	1	54	ascending_p	method-specific
+Overall	Endothelial	CellToGWAS	primary	0.786149025	-0.786149025	7	1	1	54	ascending_p	method-specific
+Overall	T_NK	CellToGWAS	primary	0.8991119862	-0.8991119862	8	1	1	54	ascending_p	method-specific
+Overall	Myeloid	CellToGWAS	primary	0.9864735603	-0.9864735603	9	1	1	54	ascending_p	method-specific
+TNBC	NormalEpi	CellToGWAS	primary	0.01422405243	-0.01422405243	1	0.7254266739	0.8785956844	54	ascending_p	method-specific
+TNBC	Myeloid	CellToGWAS	primary	0.102594614	-0.102594614	2	1	1	54	ascending_p	method-specific
+TNBC	B	CellToGWAS	primary	0.1457197666	-0.1457197666	3	1	1	54	ascending_p	method-specific
+TNBC	Perivascular	CellToGWAS	primary	0.1981709003	-0.1981709003	4	1	1	54	ascending_p	method-specific
+TNBC	Fibroblast	CellToGWAS	primary	0.2007305622	-0.2007305622	5	1	1	54	ascending_p	method-specific
+TNBC	Malignant	CellToGWAS	primary	0.2633063793	-0.2633063793	6	1	1	54	ascending_p	method-specific
+TNBC	Plasma	CellToGWAS	primary	0.8427746296	-0.8427746296	7	1	1	54	ascending_p	method-specific
+TNBC	T_NK	CellToGWAS	primary	0.8855803013	-0.8855803013	8	1	1	54	ascending_p	method-specific
+TNBC	Endothelial	CellToGWAS	primary	0.921610117	-0.921610117	9	1	1	54	ascending_p	method-specific
+LumA	NormalEpi	CellToGWAS	primary	0.0006120204926	-0.0006120204926	1	0.0330491066	0.1116284829	54	ascending_p	method-specific
+LumA	Perivascular	CellToGWAS	primary	0.008164644241	-0.008164644241	2	0.4245615005	0.6724217055	54	ascending_p	method-specific
+LumA	Plasma	CellToGWAS	primary	0.04801130295	-0.04801130295	3	1	1	54	ascending_p	method-specific
+LumA	Malignant	CellToGWAS	primary	0.09699487686	-0.09699487686	4	1	1	54	ascending_p	method-specific
+LumA	B	CellToGWAS	primary	0.3768422604	-0.3768422604	5	1	1	54	ascending_p	method-specific
+LumA	Fibroblast	CellToGWAS	primary	0.7246181965	-0.7246181965	6	1	1	54	ascending_p	method-specific
+LumA	T_NK	CellToGWAS	primary	0.8385658264	-0.8385658264	7	1	1	54	ascending_p	method-specific
+LumA	Endothelial	CellToGWAS	primary	0.8957231045	-0.8957231045	8	1	1	54	ascending_p	method-specific
+LumA	Myeloid	CellToGWAS	primary	0.9801192284	-0.9801192284	9	1	1	54	ascending_p	method-specific
+LumB	NormalEpi	CellToGWAS	primary	0.06623077393	-0.06623077393	1	1	1	54	ascending_p	method-specific
+LumB	Plasma	CellToGWAS	primary	0.2351467609	-0.2351467609	2	1	1	54	ascending_p	method-specific
+LumB	Endothelial	CellToGWAS	primary	0.2551076412	-0.2551076412	3	1	1	54	ascending_p	method-specific
+LumB	Malignant	CellToGWAS	primary	0.3448140621	-0.3448140621	4	1	1	54	ascending_p	method-specific
+LumB	B	CellToGWAS	primary	0.5937755108	-0.5937755108	5	1	1	54	ascending_p	method-specific
+LumB	T_NK	CellToGWAS	primary	0.779484272	-0.779484272	6	1	1	54	ascending_p	method-specific
+LumB	Perivascular	CellToGWAS	primary	0.8715074062	-0.8715074062	7	1	1	54	ascending_p	method-specific
+LumB	Fibroblast	CellToGWAS	primary	0.9444229603	-0.9444229603	8	1	1	54	ascending_p	method-specific
+LumB	Myeloid	CellToGWAS	primary	0.9476647377	-0.9476647377	9	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	CellToGWAS	primary	0.05834841728	-0.05834841728	1	1	1	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	CellToGWAS	primary	0.09082269669	-0.09082269669	2	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Fibroblast	CellToGWAS	primary	0.2460653782	-0.2460653782	3	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	CellToGWAS	primary	0.2866401672	-0.2866401672	4	1	1	54	ascending_p	method-specific
+LumB_HER2neg	B	CellToGWAS	primary	0.3945105076	-0.3945105076	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Myeloid	CellToGWAS	primary	0.7340936661	-0.7340936661	6	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Endothelial	CellToGWAS	primary	0.7394418716	-0.7394418716	7	1	1	54	ascending_p	method-specific
+LumB_HER2neg	T_NK	CellToGWAS	primary	0.8570389748	-0.8570389748	8	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Perivascular	CellToGWAS	primary	0.862039566	-0.862039566	9	1	1	54	ascending_p	method-specific
+HER2	Malignant	CellToGWAS	primary	0.08284568787	-0.08284568787	1	1	1	54	ascending_p	method-specific
+HER2	Perivascular	CellToGWAS	primary	0.1289713383	-0.1289713383	2	1	1	54	ascending_p	method-specific
+HER2	NormalEpi	CellToGWAS	primary	0.2706804276	-0.2706804276	3	1	1	54	ascending_p	method-specific
+HER2	Fibroblast	CellToGWAS	primary	0.3735456467	-0.3735456467	4	1	1	54	ascending_p	method-specific
+HER2	Myeloid	CellToGWAS	primary	0.5570263863	-0.5570263863	5	1	1	54	ascending_p	method-specific
+HER2	Plasma	CellToGWAS	primary	0.7701337337	-0.7701337337	6	1	1	54	ascending_p	method-specific
+HER2	T_NK	CellToGWAS	primary	0.8836057186	-0.8836057186	7	1	1	54	ascending_p	method-specific
+HER2	Endothelial	CellToGWAS	primary	0.9380369186	-0.9380369186	8	1	1	54	ascending_p	method-specific
+HER2	B	CellToGWAS	primary	0.9666824341	-0.9666824341	9	1	1	54	ascending_p	method-specific
+Overall	NormalEpi	MAGMA	primary	0.0019836	-0.0019836	1	0.1051308	0.2450472407	54	ascending_p	method-specific
+Overall	Malignant	MAGMA	primary	0.050975	-0.050975	2	1	1	54	ascending_p	method-specific
+Overall	Perivascular	MAGMA	primary	0.12859	-0.12859	3	1	1	54	ascending_p	method-specific
+Overall	B	MAGMA	primary	0.36961	-0.36961	5	1	1	54	ascending_p	method-specific
+Overall	Plasma	MAGMA	primary	0.31382	-0.31382	4	1	1	54	ascending_p	method-specific
+Overall	Fibroblast	MAGMA	primary	0.56199	-0.56199	6	1	1	54	ascending_p	method-specific
+Overall	Endothelial	MAGMA	primary	0.59501	-0.59501	7	1	1	54	ascending_p	method-specific
+Overall	T_NK	MAGMA	primary	0.66272	-0.66272	8	1	1	54	ascending_p	method-specific
+Overall	Myeloid	MAGMA	primary	0.99414	-0.99414	9	1	1	54	ascending_p	method-specific
+TNBC	NormalEpi	MAGMA	primary	0.011016	-0.011016	1	0.572832	0.9072529419	54	ascending_p	method-specific
+TNBC	Myeloid	MAGMA	primary	0.23582	-0.23582	2	1	1	54	ascending_p	method-specific
+TNBC	B	MAGMA	primary	0.25943	-0.25943	3	1	1	54	ascending_p	method-specific
+TNBC	Perivascular	MAGMA	primary	0.42332	-0.42332	6	1	1	54	ascending_p	method-specific
+TNBC	Fibroblast	MAGMA	primary	0.29756	-0.29756	4	1	1	54	ascending_p	method-specific
+TNBC	Malignant	MAGMA	primary	0.32562	-0.32562	5	1	1	54	ascending_p	method-specific
+TNBC	Plasma	MAGMA	primary	0.80822	-0.80822	8	1	1	54	ascending_p	method-specific
+TNBC	T_NK	MAGMA	primary	0.73433	-0.73433	7	1	1	54	ascending_p	method-specific
+TNBC	Endothelial	MAGMA	primary	0.84432	-0.84432	9	1	1	54	ascending_p	method-specific
+LumA	NormalEpi	MAGMA	primary	0.0013517	-0.0013517	1	0.0729918	0.2450472407	54	ascending_p	method-specific
+LumA	Perivascular	MAGMA	primary	0.047638	-0.047638	2	1	1	54	ascending_p	method-specific
+LumA	Plasma	MAGMA	primary	0.07506	-0.07506	4	1	1	54	ascending_p	method-specific
+LumA	Malignant	MAGMA	primary	0.055153	-0.055153	3	1	1	54	ascending_p	method-specific
+LumA	B	MAGMA	primary	0.30266	-0.30266	5	1	1	54	ascending_p	method-specific
+LumA	Fibroblast	MAGMA	primary	0.52702	-0.52702	6	1	1	54	ascending_p	method-specific
+LumA	T_NK	MAGMA	primary	0.76128	-0.76128	7	1	1	54	ascending_p	method-specific
+LumA	Endothelial	MAGMA	primary	0.83844	-0.83844	8	1	1	54	ascending_p	method-specific
+LumA	Myeloid	MAGMA	primary	0.94226	-0.94226	9	1	1	54	ascending_p	method-specific
+LumB	NormalEpi	MAGMA	primary	0.26274	-0.26274	2	1	1	54	ascending_p	method-specific
+LumB	Plasma	MAGMA	primary	0.3548	-0.3548	3	1	1	54	ascending_p	method-specific
+LumB	Endothelial	MAGMA	primary	0.35928	-0.35928	4	1	1	54	ascending_p	method-specific
+LumB	Malignant	MAGMA	primary	0.23097	-0.23097	1	1	1	54	ascending_p	method-specific
+LumB	B	MAGMA	primary	0.73688	-0.73688	6	1	1	54	ascending_p	method-specific
+LumB	T_NK	MAGMA	primary	0.51966	-0.51966	5	1	1	54	ascending_p	method-specific
+LumB	Perivascular	MAGMA	primary	0.85226	-0.85226	7	1	1	54	ascending_p	method-specific
+LumB	Fibroblast	MAGMA	primary	0.88727	-0.88727	8	1	1	54	ascending_p	method-specific
+LumB	Myeloid	MAGMA	primary	0.9061	-0.9061	9	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	MAGMA	primary	0.19926	-0.19926	1	1	1	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	MAGMA	primary	0.22533	-0.22533	3	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Fibroblast	MAGMA	primary	0.21968	-0.21968	2	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	MAGMA	primary	0.45976	-0.45976	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	B	MAGMA	primary	0.44345	-0.44345	4	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Myeloid	MAGMA	primary	0.48232	-0.48232	6	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Endothelial	MAGMA	primary	0.5029	-0.5029	7	1	1	54	ascending_p	method-specific
+LumB_HER2neg	T_NK	MAGMA	primary	0.80674	-0.80674	8	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Perivascular	MAGMA	primary	0.82381	-0.82381	9	1	1	54	ascending_p	method-specific
+HER2	Malignant	MAGMA	primary	0.016025	-0.016025	1	0.817275	0.9898371728	54	ascending_p	method-specific
+HER2	Perivascular	MAGMA	primary	0.20183	-0.20183	3	1	1	54	ascending_p	method-specific
+HER2	NormalEpi	MAGMA	primary	0.033469	-0.033469	2	1	1	54	ascending_p	method-specific
+HER2	Fibroblast	MAGMA	primary	0.53544	-0.53544	5	1	1	54	ascending_p	method-specific
+HER2	Myeloid	MAGMA	primary	0.71833	-0.71833	6	1	1	54	ascending_p	method-specific
+HER2	Plasma	MAGMA	primary	0.26501	-0.26501	4	1	1	54	ascending_p	method-specific
+HER2	T_NK	MAGMA	primary	0.72234	-0.72234	7	1	1	54	ascending_p	method-specific
+HER2	Endothelial	MAGMA	primary	0.92414	-0.92414	9	1	1	54	ascending_p	method-specific
+HER2	B	MAGMA	primary	0.84211	-0.84211	8	1	1	54	ascending_p	method-specific
+Overall	NormalEpi	S-LDSC	primary	0.0004652350307	-0.0004652350307	1	0.02465745663	0.0574735635	54	ascending_p	method-specific
+Overall	Malignant	S-LDSC	primary	0.01321506133	-0.01321506133	2	0.6475380049	0.4791869817	54	ascending_p	method-specific
+Overall	B	S-LDSC	primary	0.2623641465	-0.2623641465	3	1	1	54	ascending_p	method-specific
+Overall	Perivascular	S-LDSC	primary	0.5019263058	-0.5019263058	4	1	1	54	ascending_p	method-specific
+Overall	Plasma	S-LDSC	primary	0.5693307742	-0.5693307742	5	1	1	54	ascending_p	method-specific
+Overall	Fibroblast	S-LDSC	primary	0.9023012014	-0.9023012014	6	1	1	54	ascending_p	method-specific
+Overall	Myeloid	S-LDSC	primary	0.960861339	-0.960861339	7	1	1	54	ascending_p	method-specific
+Overall	T_NK	S-LDSC	primary	0.9996318529	-0.9996318529	8	1	1	54	ascending_p	method-specific
+Overall	Endothelial	S-LDSC	primary	0.9999656519	-0.9999656519	9	1	1	54	ascending_p	method-specific
+TNBC	B	S-LDSC	primary	0.01108963823	-0.01108963823	1	0.5544819117	0.4791869817	54	ascending_p	method-specific
+TNBC	NormalEpi	S-LDSC	primary	0.0225276299	-0.0225276299	2	1	0.6957468171	54	ascending_p	method-specific
+TNBC	Perivascular	S-LDSC	primary	0.09049593237	-0.09049593237	3	1	1	54	ascending_p	method-specific
+TNBC	Myeloid	S-LDSC	primary	0.2269510968	-0.2269510968	4	1	1	54	ascending_p	method-specific
+TNBC	Plasma	S-LDSC	primary	0.2674359402	-0.2674359402	5	1	1	54	ascending_p	method-specific
+TNBC	Malignant	S-LDSC	primary	0.2950400084	-0.2950400084	6	1	1	54	ascending_p	method-specific
+TNBC	T_NK	S-LDSC	primary	0.5762692063	-0.5762692063	7	1	1	54	ascending_p	method-specific
+TNBC	Endothelial	S-LDSC	primary	0.8025920374	-0.8025920374	8	1	1	54	ascending_p	method-specific
+TNBC	Fibroblast	S-LDSC	primary	0.8743342428	-0.8743342428	9	1	1	54	ascending_p	method-specific
+LumA	NormalEpi	S-LDSC	primary	6.151628643e-05	-6.151628643e-05	1	0.003321879467	0.01519902828	54	ascending_p	method-specific
+LumA	Malignant	S-LDSC	primary	0.00258584883	-0.00258584883	2	0.1318782903	0.159723513	54	ascending_p	method-specific
+LumA	B	S-LDSC	primary	0.3269469949	-0.3269469949	3	1	1	54	ascending_p	method-specific
+LumA	Perivascular	S-LDSC	primary	0.4773920148	-0.4773920148	4	1	1	54	ascending_p	method-specific
+LumA	Plasma	S-LDSC	primary	0.517500522	-0.517500522	5	1	1	54	ascending_p	method-specific
+LumA	Fibroblast	S-LDSC	primary	0.9479562693	-0.9479562693	6	1	1	54	ascending_p	method-specific
+LumA	Myeloid	S-LDSC	primary	0.9907947154	-0.9907947154	7	1	1	54	ascending_p	method-specific
+LumA	Endothelial	S-LDSC	primary	0.9988114724	-0.9988114724	8	1	1	54	ascending_p	method-specific
+LumA	T_NK	S-LDSC	primary	0.9993837395	-0.9993837395	9	1	1	54	ascending_p	method-specific
+LumB	NormalEpi	S-LDSC	primary	0.01357617221	-0.01357617221	1	0.6516562661	0.4791869817	54	ascending_p	method-specific
+LumB	Malignant	S-LDSC	primary	0.300311866	-0.300311866	2	1	1	54	ascending_p	method-specific
+LumB	Perivascular	S-LDSC	primary	0.3934443669	-0.3934443669	3	1	1	54	ascending_p	method-specific
+LumB	Fibroblast	S-LDSC	primary	0.5916126704	-0.5916126704	4	1	1	54	ascending_p	method-specific
+LumB	B	S-LDSC	primary	0.6947315465	-0.6947315465	5	1	1	54	ascending_p	method-specific
+LumB	T_NK	S-LDSC	primary	0.7622918855	-0.7622918855	6	1	1	54	ascending_p	method-specific
+LumB	Plasma	S-LDSC	primary	0.7773275893	-0.7773275893	7	1	1	54	ascending_p	method-specific
+LumB	Endothelial	S-LDSC	primary	0.9047800684	-0.9047800684	8	1	1	54	ascending_p	method-specific
+LumB	Myeloid	S-LDSC	primary	0.9571240072	-0.9571240072	9	1	1	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	S-LDSC	primary	0.001889765516	-0.001889765516	1	0.09826780683	0.1556368304	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	S-LDSC	primary	0.06047888999	-0.06047888999	2	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	S-LDSC	primary	0.1544715109	-0.1544715109	3	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Fibroblast	S-LDSC	primary	0.4884086631	-0.4884086631	4	1	1	54	ascending_p	method-specific
+LumB_HER2neg	B	S-LDSC	primary	0.5408697113	-0.5408697113	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Perivascular	S-LDSC	primary	0.9307195789	-0.9307195789	6	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Endothelial	S-LDSC	primary	0.955254578	-0.955254578	7	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Myeloid	S-LDSC	primary	0.9881608175	-0.9881608175	8	1	1	54	ascending_p	method-specific
+LumB_HER2neg	T_NK	S-LDSC	primary	0.993049625	-0.993049625	9	1	1	54	ascending_p	method-specific
+HER2	Malignant	S-LDSC	primary	0.0325562818	-0.0325562818	1	1	0.8937540075	54	ascending_p	method-specific
+HER2	NormalEpi	S-LDSC	primary	0.09736940913	-0.09736940913	2	1	1	54	ascending_p	method-specific
+HER2	Perivascular	S-LDSC	primary	0.2186779879	-0.2186779879	3	1	1	54	ascending_p	method-specific
+HER2	B	S-LDSC	primary	0.3428848436	-0.3428848436	4	1	1	54	ascending_p	method-specific
+HER2	Plasma	S-LDSC	primary	0.3461756684	-0.3461756684	5	1	1	54	ascending_p	method-specific
+HER2	Fibroblast	S-LDSC	primary	0.394382422	-0.394382422	6	1	1	54	ascending_p	method-specific
+HER2	Myeloid	S-LDSC	primary	0.4677228098	-0.4677228098	7	1	1	54	ascending_p	method-specific
+HER2	T_NK	S-LDSC	primary	0.7236912696	-0.7236912696	8	1	1	54	ascending_p	method-specific
+HER2	Endothelial	S-LDSC	primary	0.9924191787	-0.9924191787	9	1	1	54	ascending_p	method-specific
+Overall	NormalEpi	S-LDSC	baselineLD	0.0005217056174	-0.0005217056174	1	0.02765039772	0.06444974894	54	ascending_p	method-specific
+Overall	Malignant	S-LDSC	baselineLD	0.01092517089	-0.01092517089	2	0.5353333737	0.4430045479	54	ascending_p	method-specific
+Overall	B	S-LDSC	baselineLD	0.1820097413	-0.1820097413	3	1	1	54	ascending_p	method-specific
+Overall	Plasma	S-LDSC	baselineLD	0.4229440093	-0.4229440093	4	1	1	54	ascending_p	method-specific
+Overall	Perivascular	S-LDSC	baselineLD	0.5059032888	-0.5059032888	5	1	1	54	ascending_p	method-specific
+Overall	Fibroblast	S-LDSC	baselineLD	0.8471886751	-0.8471886751	6	1	1	54	ascending_p	method-specific
+Overall	Myeloid	S-LDSC	baselineLD	0.969220916	-0.969220916	7	1	1	54	ascending_p	method-specific
+Overall	T_NK	S-LDSC	baselineLD	0.9998755064	-0.9998755064	8	1	1	54	ascending_p	method-specific
+Overall	Endothelial	S-LDSC	baselineLD	0.9999747816	-0.9999747816	9	1	1	54	ascending_p	method-specific
+TNBC	B	S-LDSC	baselineLD	0.006586495366	-0.006586495366	1	0.3293247683	0.3254693517	54	ascending_p	method-specific
+TNBC	NormalEpi	S-LDSC	baselineLD	0.02541318235	-0.02541318235	2	1	0.7848646668	54	ascending_p	method-specific
+TNBC	Perivascular	S-LDSC	baselineLD	0.1246592784	-0.1246592784	3	1	1	54	ascending_p	method-specific
+TNBC	Myeloid	S-LDSC	baselineLD	0.2918295566	-0.2918295566	4	1	1	54	ascending_p	method-specific
+TNBC	Plasma	S-LDSC	baselineLD	0.3010702557	-0.3010702557	5	1	1	54	ascending_p	method-specific
+TNBC	Malignant	S-LDSC	baselineLD	0.3063994733	-0.3063994733	6	1	1	54	ascending_p	method-specific
+TNBC	T_NK	S-LDSC	baselineLD	0.6235125967	-0.6235125967	7	1	1	54	ascending_p	method-specific
+TNBC	Fibroblast	S-LDSC	baselineLD	0.8475986706	-0.8475986706	8	1	1	54	ascending_p	method-specific
+TNBC	Endothelial	S-LDSC	baselineLD	0.8815720844	-0.8815720844	9	1	1	54	ascending_p	method-specific
+LumA	NormalEpi	S-LDSC	baselineLD	8.593992295e-05	-8.593992295e-05	1	0.004640755839	0.02123345532	54	ascending_p	method-specific
+LumA	Malignant	S-LDSC	baselineLD	0.002115371264	-0.002115371264	2	0.1099993057	0.1320515471	54	ascending_p	method-specific
+LumA	B	S-LDSC	baselineLD	0.2282208707	-0.2282208707	3	1	1	54	ascending_p	method-specific
+LumA	Plasma	S-LDSC	baselineLD	0.3511787791	-0.3511787791	4	1	1	54	ascending_p	method-specific
+LumA	Perivascular	S-LDSC	baselineLD	0.4663693543	-0.4663693543	5	1	1	54	ascending_p	method-specific
+LumA	Fibroblast	S-LDSC	baselineLD	0.9169767124	-0.9169767124	6	1	1	54	ascending_p	method-specific
+LumA	Myeloid	S-LDSC	baselineLD	0.9927474778	-0.9927474778	7	1	1	54	ascending_p	method-specific
+LumA	Endothelial	S-LDSC	baselineLD	0.9994831154	-0.9994831154	8	1	1	54	ascending_p	method-specific
+LumA	T_NK	S-LDSC	baselineLD	0.9998029111	-0.9998029111	9	1	1	54	ascending_p	method-specific
+LumB	NormalEpi	S-LDSC	baselineLD	0.01255106308	-0.01255106308	1	0.6024510276	0.4430045479	54	ascending_p	method-specific
+LumB	Malignant	S-LDSC	baselineLD	0.2605648854	-0.2605648854	2	1	1	54	ascending_p	method-specific
+LumB	Perivascular	S-LDSC	baselineLD	0.4585301887	-0.4585301887	3	1	1	54	ascending_p	method-specific
+LumB	Fibroblast	S-LDSC	baselineLD	0.5493257063	-0.5493257063	4	1	1	54	ascending_p	method-specific
+LumB	B	S-LDSC	baselineLD	0.6156083606	-0.6156083606	5	1	1	54	ascending_p	method-specific
+LumB	T_NK	S-LDSC	baselineLD	0.7428549019	-0.7428549019	6	1	1	54	ascending_p	method-specific
+LumB	Plasma	S-LDSC	baselineLD	0.7761790434	-0.7761790434	7	1	1	54	ascending_p	method-specific
+LumB	Endothelial	S-LDSC	baselineLD	0.9403517724	-0.9403517724	8	1	1	54	ascending_p	method-specific
+LumB	Myeloid	S-LDSC	baselineLD	0.9498827239	-0.9498827239	9	1	1	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	S-LDSC	baselineLD	0.002137852669	-0.002137852669	1	0.1099993057	0.1320515471	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	S-LDSC	baselineLD	0.06011776851	-0.06011776851	2	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	S-LDSC	baselineLD	0.1744549838	-0.1744549838	3	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Fibroblast	S-LDSC	baselineLD	0.4264516648	-0.4264516648	4	1	1	54	ascending_p	method-specific
+LumB_HER2neg	B	S-LDSC	baselineLD	0.498287363	-0.498287363	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Perivascular	S-LDSC	baselineLD	0.9541366349	-0.9541366349	6	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Endothelial	S-LDSC	baselineLD	0.9742661377	-0.9742661377	7	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Myeloid	S-LDSC	baselineLD	0.9899997945	-0.9899997945	8	1	1	54	ascending_p	method-specific
+LumB_HER2neg	T_NK	S-LDSC	baselineLD	0.9956743905	-0.9956743905	9	1	1	54	ascending_p	method-specific
+HER2	Malignant	S-LDSC	baselineLD	0.04139424049	-0.04139424049	1	1	1	54	ascending_p	method-specific
+HER2	NormalEpi	S-LDSC	baselineLD	0.1120599494	-0.1120599494	2	1	1	54	ascending_p	method-specific
+HER2	Perivascular	S-LDSC	baselineLD	0.2256318958	-0.2256318958	3	1	1	54	ascending_p	method-specific
+HER2	B	S-LDSC	baselineLD	0.278756127	-0.278756127	4	1	1	54	ascending_p	method-specific
+HER2	Plasma	S-LDSC	baselineLD	0.3636439083	-0.3636439083	5	1	1	54	ascending_p	method-specific
+HER2	Fibroblast	S-LDSC	baselineLD	0.3874614436	-0.3874614436	6	1	1	54	ascending_p	method-specific
+HER2	Myeloid	S-LDSC	baselineLD	0.4857264624	-0.4857264624	7	1	1	54	ascending_p	method-specific
+HER2	T_NK	S-LDSC	baselineLD	0.7515318009	-0.7515318009	8	1	1	54	ascending_p	method-specific
+HER2	Endothelial	S-LDSC	baselineLD	0.9957167792	-0.9957167792	9	1	1	54	ascending_p	method-specific
+Overall	NormalEpi	CELLECT-LDSC	primary	0.0001085501204	-0.0001085501204	1	0.005753156382	0.01340991505	54	ascending_p	method-specific
+Overall	Malignant	CELLECT-LDSC	primary	0.005232315696	-0.005232315696	2	0.2511511534	0.1846807426	54	ascending_p	method-specific
+Overall	B	CELLECT-LDSC	primary	0.5207127103	-0.5207127103	3	1	1	54	ascending_p	method-specific
+Overall	Plasma	CELLECT-LDSC	primary	0.7873170149	-0.7873170149	4	1	1	54	ascending_p	method-specific
+Overall	Perivascular	CELLECT-LDSC	primary	0.9059009709	-0.9059009709	5	1	1	54	ascending_p	method-specific
+Overall	Fibroblast	CELLECT-LDSC	primary	0.932820116	-0.932820116	6	1	1	54	ascending_p	method-specific
+Overall	T_NK	CELLECT-LDSC	primary	0.976555009	-0.976555009	7	1	1	54	ascending_p	method-specific
+Overall	Myeloid	CELLECT-LDSC	primary	0.9977095318	-0.9977095318	8	1	1	54	ascending_p	method-specific
+Overall	Endothelial	CELLECT-LDSC	primary	0.9998178269	-0.9998178269	9	1	1	54	ascending_p	method-specific
+TNBC	NormalEpi	CELLECT-LDSC	primary	0.004595652856	-0.004595652856	1	0.2251869899	0.1846807426	54	ascending_p	method-specific
+TNBC	Perivascular	CELLECT-LDSC	primary	0.1182636045	-0.1182636045	2	1	1	54	ascending_p	method-specific
+TNBC	B	CELLECT-LDSC	primary	0.1573887585	-0.1573887585	3	1	1	54	ascending_p	method-specific
+TNBC	Malignant	CELLECT-LDSC	primary	0.2493796222	-0.2493796222	4	1	1	54	ascending_p	method-specific
+TNBC	Myeloid	CELLECT-LDSC	primary	0.2550687679	-0.2550687679	5	1	1	54	ascending_p	method-specific
+TNBC	T_NK	CELLECT-LDSC	primary	0.4509880238	-0.4509880238	6	1	1	54	ascending_p	method-specific
+TNBC	Plasma	CELLECT-LDSC	primary	0.4669636419	-0.4669636419	7	1	1	54	ascending_p	method-specific
+TNBC	Fibroblast	CELLECT-LDSC	primary	0.7302854574	-0.7302854574	8	1	1	54	ascending_p	method-specific
+TNBC	Endothelial	CELLECT-LDSC	primary	0.7316768979	-0.7316768979	9	1	1	54	ascending_p	method-specific
+LumA	NormalEpi	CELLECT-LDSC	primary	5.498894309e-06	-5.498894309e-06	1	0.0002969402927	0.00135862964	54	ascending_p	method-specific
+LumA	Malignant	CELLECT-LDSC	primary	0.001145677895	-0.001145677895	2	0.05957525053	0.09435545031	54	ascending_p	method-specific
+LumA	Plasma	CELLECT-LDSC	primary	0.6551904651	-0.6551904651	3	1	1	54	ascending_p	method-specific
+LumA	B	CELLECT-LDSC	primary	0.6740911951	-0.6740911951	4	1	1	54	ascending_p	method-specific
+LumA	Perivascular	CELLECT-LDSC	primary	0.9091988823	-0.9091988823	5	1	1	54	ascending_p	method-specific
+LumA	Fibroblast	CELLECT-LDSC	primary	0.9722267175	-0.9722267175	6	1	1	54	ascending_p	method-specific
+LumA	T_NK	CELLECT-LDSC	primary	0.9764317214	-0.9764317214	7	1	1	54	ascending_p	method-specific
+LumA	Myeloid	CELLECT-LDSC	primary	0.9975185717	-0.9975185717	8	1	1	54	ascending_p	method-specific
+LumA	Endothelial	CELLECT-LDSC	primary	0.9993829721	-0.9993829721	9	1	1	54	ascending_p	method-specific
+LumB	NormalEpi	CELLECT-LDSC	primary	0.002447162788	-0.002447162788	1	0.1248053022	0.1435061468	54	ascending_p	method-specific
+LumB	Malignant	CELLECT-LDSC	primary	0.006884980994	-0.006884980994	2	0.3235941067	0.2126368213	54	ascending_p	method-specific
+LumB	Plasma	CELLECT-LDSC	primary	0.4488254812	-0.4488254812	3	1	1	54	ascending_p	method-specific
+LumB	T_NK	CELLECT-LDSC	primary	0.6159835114	-0.6159835114	4	1	1	54	ascending_p	method-specific
+LumB	Fibroblast	CELLECT-LDSC	primary	0.7749031696	-0.7749031696	5	1	1	54	ascending_p	method-specific
+LumB	B	CELLECT-LDSC	primary	0.7932517734	-0.7932517734	6	1	1	54	ascending_p	method-specific
+LumB	Endothelial	CELLECT-LDSC	primary	0.8798436689	-0.8798436689	7	1	1	54	ascending_p	method-specific
+LumB	Perivascular	CELLECT-LDSC	primary	0.8837029713	-0.8837029713	8	1	1	54	ascending_p	method-specific
+LumB	Myeloid	CELLECT-LDSC	primary	0.9568889562	-0.9568889562	9	1	1	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	CELLECT-LDSC	primary	0.00290412159	-0.00290412159	1	0.1452060795	0.1435061468	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	CELLECT-LDSC	primary	0.01287573696	-0.01287573696	2	0.5922839001	0.3534722293	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	CELLECT-LDSC	primary	0.09895735386	-0.09895735386	3	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Fibroblast	CELLECT-LDSC	primary	0.5713640369	-0.5713640369	4	1	1	54	ascending_p	method-specific
+LumB_HER2neg	B	CELLECT-LDSC	primary	0.7223038084	-0.7223038084	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Perivascular	CELLECT-LDSC	primary	0.9505382499	-0.9505382499	6	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Endothelial	CELLECT-LDSC	primary	0.9650355217	-0.9650355217	7	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Myeloid	CELLECT-LDSC	primary	0.9875815863	-0.9875815863	8	1	1	54	ascending_p	method-specific
+LumB_HER2neg	T_NK	CELLECT-LDSC	primary	0.9901893042	-0.9901893042	9	1	1	54	ascending_p	method-specific
+HER2	NormalEpi	CELLECT-LDSC	primary	0.03599846255	-0.03599846255	1	1	0.8894256822	54	ascending_p	method-specific
+HER2	Malignant	CELLECT-LDSC	primary	0.06246346271	-0.06246346271	2	1	1	54	ascending_p	method-specific
+HER2	Perivascular	CELLECT-LDSC	primary	0.1716803938	-0.1716803938	3	1	1	54	ascending_p	method-specific
+HER2	B	CELLECT-LDSC	primary	0.4153364613	-0.4153364613	4	1	1	54	ascending_p	method-specific
+HER2	T_NK	CELLECT-LDSC	primary	0.4666306421	-0.4666306421	5	1	1	54	ascending_p	method-specific
+HER2	Fibroblast	CELLECT-LDSC	primary	0.6103181113	-0.6103181113	6	1	1	54	ascending_p	method-specific
+HER2	Myeloid	CELLECT-LDSC	primary	0.7503578686	-0.7503578686	7	1	1	54	ascending_p	method-specific
+HER2	Plasma	CELLECT-LDSC	primary	0.7833595436	-0.7833595436	8	1	1	54	ascending_p	method-specific
+HER2	Endothelial	CELLECT-LDSC	primary	0.9615203183	-0.9615203183	9	1	1	54	ascending_p	method-specific
+Overall	NormalEpi	CELLECT-LDSC	baselineLD	0.0001333536782	-0.0001333536782	1	0.007067744947	0.01647406276	54	ascending_p	method-specific
+Overall	Malignant	CELLECT-LDSC	baselineLD	0.005297315844	-0.005297315844	2	0.2542711605	0.1869749994	54	ascending_p	method-specific
+Overall	B	CELLECT-LDSC	baselineLD	0.4365962365	-0.4365962365	3	1	1	54	ascending_p	method-specific
+Overall	Plasma	CELLECT-LDSC	baselineLD	0.6008121316	-0.6008121316	4	1	1	54	ascending_p	method-specific
+Overall	Fibroblast	CELLECT-LDSC	baselineLD	0.8963306343	-0.8963306343	5	1	1	54	ascending_p	method-specific
+Overall	Perivascular	CELLECT-LDSC	baselineLD	0.9182409706	-0.9182409706	6	1	1	54	ascending_p	method-specific
+Overall	T_NK	CELLECT-LDSC	baselineLD	0.9934408567	-0.9934408567	7	1	1	54	ascending_p	method-specific
+Overall	Myeloid	CELLECT-LDSC	baselineLD	0.9983314392	-0.9983314392	8	1	1	54	ascending_p	method-specific
+Overall	Endothelial	CELLECT-LDSC	baselineLD	0.9998604246	-0.9998604246	9	1	1	54	ascending_p	method-specific
+TNBC	NormalEpi	CELLECT-LDSC	baselineLD	0.004561400807	-0.004561400807	1	0.2235086396	0.1869749994	54	ascending_p	method-specific
+TNBC	B	CELLECT-LDSC	baselineLD	0.1336205785	-0.1336205785	2	1	1	54	ascending_p	method-specific
+TNBC	Perivascular	CELLECT-LDSC	baselineLD	0.1605630644	-0.1605630644	3	1	1	54	ascending_p	method-specific
+TNBC	Malignant	CELLECT-LDSC	baselineLD	0.2555411585	-0.2555411585	4	1	1	54	ascending_p	method-specific
+TNBC	Myeloid	CELLECT-LDSC	baselineLD	0.3765692591	-0.3765692591	5	1	1	54	ascending_p	method-specific
+TNBC	Plasma	CELLECT-LDSC	baselineLD	0.4837602032	-0.4837602032	6	1	1	54	ascending_p	method-specific
+TNBC	T_NK	CELLECT-LDSC	baselineLD	0.49770528	-0.49770528	7	1	1	54	ascending_p	method-specific
+TNBC	Fibroblast	CELLECT-LDSC	baselineLD	0.7144008749	-0.7144008749	8	1	1	54	ascending_p	method-specific
+TNBC	Endothelial	CELLECT-LDSC	baselineLD	0.8251229584	-0.8251229584	9	1	1	54	ascending_p	method-specific
+LumA	NormalEpi	CELLECT-LDSC	baselineLD	1.096535708e-05	-1.096535708e-05	1	0.0005921292821	0.002709246314	54	ascending_p	method-specific
+LumA	Malignant	CELLECT-LDSC	baselineLD	0.001187371007	-0.001187371007	2	0.06174329238	0.09778920111	54	ascending_p	method-specific
+LumA	Plasma	CELLECT-LDSC	baselineLD	0.3964976115	-0.3964976115	3	1	1	54	ascending_p	method-specific
+LumA	B	CELLECT-LDSC	baselineLD	0.5915577881	-0.5915577881	4	1	1	54	ascending_p	method-specific
+LumA	Perivascular	CELLECT-LDSC	baselineLD	0.915188257	-0.915188257	5	1	1	54	ascending_p	method-specific
+LumA	Fibroblast	CELLECT-LDSC	baselineLD	0.9543377012	-0.9543377012	6	1	1	54	ascending_p	method-specific
+LumA	T_NK	CELLECT-LDSC	baselineLD	0.9923896337	-0.9923896337	7	1	1	54	ascending_p	method-specific
+LumA	Myeloid	CELLECT-LDSC	baselineLD	0.9980829648	-0.9980829648	8	1	1	54	ascending_p	method-specific
+LumA	Endothelial	CELLECT-LDSC	baselineLD	0.9997667693	-0.9997667693	9	1	1	54	ascending_p	method-specific
+LumB	NormalEpi	CELLECT-LDSC	baselineLD	0.003494865985	-0.003494865985	1	0.1782381652	0.1776109563	54	ascending_p	method-specific
+LumB	Malignant	CELLECT-LDSC	baselineLD	0.008497851279	-0.008497851279	2	0.3993990101	0.2624489574	54	ascending_p	method-specific
+LumB	Plasma	CELLECT-LDSC	baselineLD	0.4622019793	-0.4622019793	3	1	1	54	ascending_p	method-specific
+LumB	T_NK	CELLECT-LDSC	baselineLD	0.6622152757	-0.6622152757	4	1	1	54	ascending_p	method-specific
+LumB	B	CELLECT-LDSC	baselineLD	0.7538484029	-0.7538484029	5	1	1	54	ascending_p	method-specific
+LumB	Fibroblast	CELLECT-LDSC	baselineLD	0.7828999647	-0.7828999647	6	1	1	54	ascending_p	method-specific
+LumB	Endothelial	CELLECT-LDSC	baselineLD	0.9275825254	-0.9275825254	7	1	1	54	ascending_p	method-specific
+LumB	Perivascular	CELLECT-LDSC	baselineLD	0.9308406507	-0.9308406507	8	1	1	54	ascending_p	method-specific
+LumB	Myeloid	CELLECT-LDSC	baselineLD	0.9609008234	-0.9609008234	9	1	1	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	CELLECT-LDSC	baselineLD	0.003594297695	-0.003594297695	1	0.1797148847	0.1776109563	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	CELLECT-LDSC	baselineLD	0.01446635745	-0.01446635745	2	0.6654524427	0.3971388694	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	CELLECT-LDSC	baselineLD	0.1034957224	-0.1034957224	3	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Fibroblast	CELLECT-LDSC	baselineLD	0.5394530724	-0.5394530724	4	1	1	54	ascending_p	method-specific
+LumB_HER2neg	B	CELLECT-LDSC	baselineLD	0.7449567998	-0.7449567998	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Perivascular	CELLECT-LDSC	baselineLD	0.9741390421	-0.9741390421	6	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Endothelial	CELLECT-LDSC	baselineLD	0.9810782491	-0.9810782491	7	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Myeloid	CELLECT-LDSC	baselineLD	0.9919997181	-0.9919997181	8	1	1	54	ascending_p	method-specific
+LumB_HER2neg	T_NK	CELLECT-LDSC	baselineLD	0.9957271632	-0.9957271632	9	1	1	54	ascending_p	method-specific
+HER2	NormalEpi	CELLECT-LDSC	baselineLD	0.03696263355	-0.03696263355	1	1	0.9132477676	54	ascending_p	method-specific
+HER2	Malignant	CELLECT-LDSC	baselineLD	0.06635153904	-0.06635153904	2	1	1	54	ascending_p	method-specific
+HER2	Perivascular	CELLECT-LDSC	baselineLD	0.1723195955	-0.1723195955	3	1	1	54	ascending_p	method-specific
+HER2	B	CELLECT-LDSC	baselineLD	0.346354283	-0.346354283	4	1	1	54	ascending_p	method-specific
+HER2	T_NK	CELLECT-LDSC	baselineLD	0.4788439366	-0.4788439366	5	1	1	54	ascending_p	method-specific
+HER2	Fibroblast	CELLECT-LDSC	baselineLD	0.6089572086	-0.6089572086	6	1	1	54	ascending_p	method-specific
+HER2	Myeloid	CELLECT-LDSC	baselineLD	0.7587502713	-0.7587502713	7	1	1	54	ascending_p	method-specific
+HER2	Plasma	CELLECT-LDSC	baselineLD	0.7702747559	-0.7702747559	8	1	1	54	ascending_p	method-specific
+HER2	Endothelial	CELLECT-LDSC	baselineLD	0.9697463027	-0.9697463027	9	1	1	54	ascending_p	method-specific
+Overall	Malignant	scDRS	primary	0.005994005994	0.6080096587	2	0.3056943057	0.3702396223	54	score	matched-control donor tail
+Overall	NormalEpi	scDRS	primary	0.003996003996	0.7843351741	1	0.2077922078	0.3291018865	54	score	matched-control donor tail
+Overall	T_NK	scDRS	primary	0.991008991	-0.3551450925	7	1	1	54	score	matched-control donor tail
+Overall	B	scDRS	primary	0.975024975	-0.4385747933	8	1	1	54	score	matched-control donor tail
+Overall	Plasma	scDRS	primary	0.3956043956	0.04436954819	5	1	1	54	score	matched-control donor tail
+Overall	Myeloid	scDRS	primary	1	-1.109832821	9	1	1	54	score	matched-control donor tail
+Overall	Fibroblast	scDRS	primary	0.05294705295	0.6033298307	3	1	1	54	score	matched-control donor tail
+Overall	Endothelial	scDRS	primary	0.8281718282	-0.2906124288	6	1	1	54	score	matched-control donor tail
+Overall	Perivascular	scDRS	primary	0.1248751249	0.3822627208	4	1	1	54	score	matched-control donor tail
+TNBC	Malignant	scDRS	primary	0.3206793207	0.09665906594	4	1	1	54	score	matched-control donor tail
+TNBC	NormalEpi	scDRS	primary	0.02497502497	0.570277119	1	1	1	54	score	matched-control donor tail
+TNBC	T_NK	scDRS	primary	0.6633366633	-0.07738279598	6	1	1	54	score	matched-control donor tail
+TNBC	B	scDRS	primary	0.3126873127	0.1059705389	3	1	1	54	score	matched-control donor tail
+TNBC	Plasma	scDRS	primary	0.7982017982	-0.3957216297	8	1	1	54	score	matched-control donor tail
+TNBC	Myeloid	scDRS	primary	0.1258741259	0.4150422727	2	1	1	54	score	matched-control donor tail
+TNBC	Fibroblast	scDRS	primary	0.8511488511	-0.4237453327	9	1	1	54	score	matched-control donor tail
+TNBC	Endothelial	scDRS	primary	0.5514485514	-0.05599883724	5	1	1	54	score	matched-control donor tail
+TNBC	Perivascular	scDRS	primary	0.5854145854	-0.08225480861	7	1	1	54	score	matched-control donor tail
+LumA	Malignant	scDRS	primary	0.000999000999	0.7466294618	2	0.05394605395	0.2468264148	54	score	matched-control donor tail
+LumA	NormalEpi	scDRS	primary	0.001998001998	1.028935991	1	0.1058941059	0.2468264148	54	score	matched-control donor tail
+LumA	T_NK	scDRS	primary	0.994005994	-0.413533281	8	1	1	54	score	matched-control donor tail
+LumA	B	scDRS	primary	0.963036963	-0.3907724524	7	1	1	54	score	matched-control donor tail
+LumA	Plasma	scDRS	primary	0.4625374625	-0.007502331681	5	1	1	54	score	matched-control donor tail
+LumA	Myeloid	scDRS	primary	1	-1.259566455	9	1	1	54	score	matched-control donor tail
+LumA	Fibroblast	scDRS	primary	0.2407592408	0.2266833404	3	1	1	54	score	matched-control donor tail
+LumA	Endothelial	scDRS	primary	0.8361638362	-0.3146082817	6	1	1	54	score	matched-control donor tail
+LumA	Perivascular	scDRS	primary	0.3766233766	0.08170116576	4	1	1	54	score	matched-control donor tail
+LumB	Malignant	scDRS	primary	0.5334665335	-0.0185476787	6	1	1	54	score	matched-control donor tail
+LumB	NormalEpi	scDRS	primary	0.08591408591	0.4051802982	1	1	1	54	score	matched-control donor tail
+LumB	T_NK	scDRS	primary	0.06693306693	0.2361063153	2	1	1	54	score	matched-control donor tail
+LumB	B	scDRS	primary	0.1888111888	0.1909405148	3	1	1	54	score	matched-control donor tail
+LumB	Plasma	scDRS	primary	0.4165834166	0.03459390263	5	1	1	54	score	matched-control donor tail
+LumB	Myeloid	scDRS	primary	0.999000999	-0.9134927199	9	1	1	54	score	matched-control donor tail
+LumB	Fibroblast	scDRS	primary	0.4075924076	0.08178977753	4	1	1	54	score	matched-control donor tail
+LumB	Endothelial	scDRS	primary	0.8251748252	-0.2943182155	8	1	1	54	score	matched-control donor tail
+LumB	Perivascular	scDRS	primary	0.6523476523	-0.1286310828	7	1	1	54	score	matched-control donor tail
+LumB_HER2neg	Malignant	scDRS	primary	0.5244755245	-0.01839412762	5	1	1	54	score	matched-control donor tail
+LumB_HER2neg	NormalEpi	scDRS	primary	0.5024975025	-0.02065532636	6	1	1	54	score	matched-control donor tail
+LumB_HER2neg	T_NK	scDRS	primary	0.5904095904	-0.0353657201	7	1	1	54	score	matched-control donor tail
+LumB_HER2neg	B	scDRS	primary	0.4305694306	0.03569327876	4	1	1	54	score	matched-control donor tail
+LumB_HER2neg	Plasma	scDRS	primary	0.1018981019	0.522553113	2	1	1	54	score	matched-control donor tail
+LumB_HER2neg	Myeloid	scDRS	primary	0.951048951	-0.5541499967	9	1	1	54	score	matched-control donor tail
+LumB_HER2neg	Fibroblast	scDRS	primary	0.04095904096	0.6893696071	1	1	1	54	score	matched-control donor tail
+LumB_HER2neg	Endothelial	scDRS	primary	0.9470529471	-0.5238125295	8	1	1	54	score	matched-control donor tail
+LumB_HER2neg	Perivascular	scDRS	primary	0.2977022977	0.1725317111	3	1	1	54	score	matched-control donor tail
+HER2	Malignant	scDRS	primary	0.2067932068	0.1815176969	1	1	1	54	score	matched-control donor tail
+HER2	NormalEpi	scDRS	primary	0.5904095904	-0.07301350359	4	1	1	54	score	matched-control donor tail
+HER2	T_NK	scDRS	primary	0.1578421578	0.1674961325	2	1	1	54	score	matched-control donor tail
+HER2	B	scDRS	primary	0.7342657343	-0.1651183728	5	1	1	54	score	matched-control donor tail
+HER2	Plasma	scDRS	primary	0.4475524476	-0.04908041519	3	1	1	54	score	matched-control donor tail
+HER2	Myeloid	scDRS	primary	0.975024975	-0.6336954611	9	1	1	54	score	matched-control donor tail
+HER2	Fibroblast	scDRS	primary	0.7712287712	-0.2952422107	6	1	1	54	score	matched-control donor tail
+HER2	Endothelial	scDRS	primary	0.9350649351	-0.5096908157	8	1	1	54	score	matched-control donor tail
+HER2	Perivascular	scDRS	primary	0.8631368631	-0.3664051045	7	1	1	54	score	matched-control donor tail
+Overall	Malignant	RolyPoly	primary	0.3442076446	-0.3442076446	4	1	1	54	ascending_p	method-specific
+Overall	NormalEpi	RolyPoly	primary	0.1434963259	-0.1434963259	2	1	1	54	ascending_p	method-specific
+Overall	T_NK	RolyPoly	primary	0.8869450258	-0.8869450258	6	1	1	54	ascending_p	method-specific
+Overall	B	RolyPoly	primary	0.04773435497	-0.04773435497	1	1	1	54	ascending_p	method-specific
+Overall	Plasma	RolyPoly	primary	0.2480604623	-0.2480604623	3	1	1	54	ascending_p	method-specific
+Overall	Myeloid	RolyPoly	primary	0.9933152398	-0.9933152398	8	1	1	54	ascending_p	method-specific
+Overall	Fibroblast	RolyPoly	primary	0.9698457882	-0.9698457882	7	1	1	54	ascending_p	method-specific
+Overall	Endothelial	RolyPoly	primary	0.9989667331	-0.9989667331	9	1	1	54	ascending_p	method-specific
+Overall	Perivascular	RolyPoly	primary	0.6971580437	-0.6971580437	5	1	1	54	ascending_p	method-specific
+TNBC	Malignant	RolyPoly	primary	0.341140133	-0.341140133	3	1	1	54	ascending_p	method-specific
+TNBC	NormalEpi	RolyPoly	primary	0.6389207978	-0.6389207978	7	1	1	54	ascending_p	method-specific
+TNBC	T_NK	RolyPoly	primary	0.4340324927	-0.4340324927	5	1	1	54	ascending_p	method-specific
+TNBC	B	RolyPoly	primary	0.1120712729	-0.1120712729	1	1	1	54	ascending_p	method-specific
+TNBC	Plasma	RolyPoly	primary	0.5276862693	-0.5276862693	6	1	1	54	ascending_p	method-specific
+TNBC	Myeloid	RolyPoly	primary	0.427645128	-0.427645128	4	1	1	54	ascending_p	method-specific
+TNBC	Fibroblast	RolyPoly	primary	0.9815578302	-0.9815578302	9	1	1	54	ascending_p	method-specific
+TNBC	Endothelial	RolyPoly	primary	0.7336421638	-0.7336421638	8	1	1	54	ascending_p	method-specific
+TNBC	Perivascular	RolyPoly	primary	0.2881331406	-0.2881331406	2	1	1	54	ascending_p	method-specific
+LumA	Malignant	RolyPoly	primary	0.2457270238	-0.2457270238	2	1	1	54	ascending_p	method-specific
+LumA	NormalEpi	RolyPoly	primary	0.2573718461	-0.2573718461	3	1	1	54	ascending_p	method-specific
+LumA	T_NK	RolyPoly	primary	0.9574657535	-0.9574657535	7	1	1	54	ascending_p	method-specific
+LumA	B	RolyPoly	primary	0.3222164951	-0.3222164951	4	1	1	54	ascending_p	method-specific
+LumA	Plasma	RolyPoly	primary	0.06281485915	-0.06281485915	1	1	1	54	ascending_p	method-specific
+LumA	Myeloid	RolyPoly	primary	0.9999999922	-0.9999999922	9	1	1	54	ascending_p	method-specific
+LumA	Fibroblast	RolyPoly	primary	0.8308940791	-0.8308940791	6	1	1	54	ascending_p	method-specific
+LumA	Endothelial	RolyPoly	primary	0.9783763944	-0.9783763944	8	1	1	54	ascending_p	method-specific
+LumA	Perivascular	RolyPoly	primary	0.7313830837	-0.7313830837	5	1	1	54	ascending_p	method-specific
+LumB	Malignant	RolyPoly	primary	0.887969162	-0.887969162	8	1	1	54	ascending_p	method-specific
+LumB	NormalEpi	RolyPoly	primary	0.474375448	-0.474375448	4	1	1	54	ascending_p	method-specific
+LumB	T_NK	RolyPoly	primary	0.09259314674	-0.09259314674	2	1	1	54	ascending_p	method-specific
+LumB	B	RolyPoly	primary	0.2230661684	-0.2230661684	3	1	1	54	ascending_p	method-specific
+LumB	Plasma	RolyPoly	primary	0.06450492591	-0.06450492591	1	1	1	54	ascending_p	method-specific
+LumB	Myeloid	RolyPoly	primary	0.9803612319	-0.9803612319	9	1	1	54	ascending_p	method-specific
+LumB	Fibroblast	RolyPoly	primary	0.8133691141	-0.8133691141	6	1	1	54	ascending_p	method-specific
+LumB	Endothelial	RolyPoly	primary	0.8656369989	-0.8656369989	7	1	1	54	ascending_p	method-specific
+LumB	Perivascular	RolyPoly	primary	0.4754722195	-0.4754722195	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	RolyPoly	primary	0.6888189299	-0.6888189299	7	1	1	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	RolyPoly	primary	0.5702878917	-0.5702878917	6	1	1	54	ascending_p	method-specific
+LumB_HER2neg	T_NK	RolyPoly	primary	0.8368800488	-0.8368800488	8	1	1	54	ascending_p	method-specific
+LumB_HER2neg	B	RolyPoly	primary	0.2973489178	-0.2973489178	3	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	RolyPoly	primary	0.01109601398	-0.01109601398	1	0.5991847549	1	54	ascending_p	method-specific
+LumB_HER2neg	Myeloid	RolyPoly	primary	0.4928511837	-0.4928511837	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Fibroblast	RolyPoly	primary	0.3569354396	-0.3569354396	4	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Endothelial	RolyPoly	primary	0.8829122561	-0.8829122561	9	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Perivascular	RolyPoly	primary	0.1758747008	-0.1758747008	2	1	1	54	ascending_p	method-specific
+HER2	Malignant	RolyPoly	primary	0.05466476465	-0.05466476465	1	1	1	54	ascending_p	method-specific
+HER2	NormalEpi	RolyPoly	primary	0.9020359046	-0.9020359046	7	1	1	54	ascending_p	method-specific
+HER2	T_NK	RolyPoly	primary	0.1696393934	-0.1696393934	2	1	1	54	ascending_p	method-specific
+HER2	B	RolyPoly	primary	0.9782964618	-0.9782964618	8	1	1	54	ascending_p	method-specific
+HER2	Plasma	RolyPoly	primary	0.3888519843	-0.3888519843	5	1	1	54	ascending_p	method-specific
+HER2	Myeloid	RolyPoly	primary	0.7191651482	-0.7191651482	6	1	1	54	ascending_p	method-specific
+HER2	Fibroblast	RolyPoly	primary	0.3807579135	-0.3807579135	4	1	1	54	ascending_p	method-specific
+HER2	Endothelial	RolyPoly	primary	0.999386305	-0.999386305	9	1	1	54	ascending_p	method-specific
+HER2	Perivascular	RolyPoly	primary	0.3295415565	-0.3295415565	3	1	1	54	ascending_p	method-specific
+Overall	Malignant	RolyPoly	all_snps_overall	0.3487482248	-0.3487482248	4	1	1	9	ascending_p	method-specific
+Overall	NormalEpi	RolyPoly	all_snps_overall	0.1326269679	-0.1326269679	2	1	1	9	ascending_p	method-specific
+Overall	T_NK	RolyPoly	all_snps_overall	0.8949882934	-0.8949882934	6	1	1	9	ascending_p	method-specific
+Overall	B	RolyPoly	all_snps_overall	0.04448887667	-0.04448887667	1	0.4003998901	1	9	ascending_p	method-specific
+Overall	Plasma	RolyPoly	all_snps_overall	0.2446649756	-0.2446649756	3	1	1	9	ascending_p	method-specific
+Overall	Myeloid	RolyPoly	all_snps_overall	0.9929454393	-0.9929454393	8	1	1	9	ascending_p	method-specific
+Overall	Fibroblast	RolyPoly	all_snps_overall	0.9713394869	-0.9713394869	7	1	1	9	ascending_p	method-specific
+Overall	Endothelial	RolyPoly	all_snps_overall	0.9987640185	-0.9987640185	9	1	1	9	ascending_p	method-specific
+Overall	Perivascular	RolyPoly	all_snps_overall	0.6885547417	-0.6885547417	5	1	1	9	ascending_p	method-specific
+Overall	Malignant	EPIC	primary	0.01176920622	-0.01176920622	2	0.5884603108	0.5815711854	54	ascending_p	method-specific
+Overall	NormalEpi	EPIC	primary	0.005615969468	-0.005615969468	1	0.2976463818	0.5815711854	54	ascending_p	method-specific
+Overall	T_NK	EPIC	primary	0.4400719255	-0.4400719255	4	1	1	54	ascending_p	method-specific
+Overall	B	EPIC	primary	0.6988407998	-0.6988407998	7	1	1	54	ascending_p	method-specific
+Overall	Plasma	EPIC	primary	0.4133453203	-0.4133453203	3	1	1	54	ascending_p	method-specific
+Overall	Myeloid	EPIC	primary	0.8512049243	-0.8512049243	8	1	1	54	ascending_p	method-specific
+Overall	Fibroblast	EPIC	primary	0.6788951709	-0.6788951709	6	1	1	54	ascending_p	method-specific
+Overall	Endothelial	EPIC	primary	0.9798241736	-0.9798241736	9	1	1	54	ascending_p	method-specific
+Overall	Perivascular	EPIC	primary	0.6661941154	-0.6661941154	5	1	1	54	ascending_p	method-specific
+TNBC	Malignant	EPIC	primary	0.2583937643	-0.2583937643	2	1	1	54	ascending_p	method-specific
+TNBC	NormalEpi	EPIC	primary	0.03972237026	-0.03972237026	1	1	1	54	ascending_p	method-specific
+TNBC	T_NK	EPIC	primary	0.3842022251	-0.3842022251	4	1	1	54	ascending_p	method-specific
+TNBC	B	EPIC	primary	0.3387212509	-0.3387212509	3	1	1	54	ascending_p	method-specific
+TNBC	Plasma	EPIC	primary	0.475496917	-0.475496917	5	1	1	54	ascending_p	method-specific
+TNBC	Myeloid	EPIC	primary	0.494772294	-0.494772294	6	1	1	54	ascending_p	method-specific
+TNBC	Fibroblast	EPIC	primary	0.6010784844	-0.6010784844	8	1	1	54	ascending_p	method-specific
+TNBC	Endothelial	EPIC	primary	0.9712082634	-0.9712082634	9	1	1	54	ascending_p	method-specific
+TNBC	Perivascular	EPIC	primary	0.5813671905	-0.5813671905	7	1	1	54	ascending_p	method-specific
+LumA	Malignant	EPIC	primary	0.00548520122	-0.00548520122	1	0.2962008659	0.5815711854	54	ascending_p	method-specific
+LumA	NormalEpi	EPIC	primary	0.00992813954	-0.00992813954	2	0.5162632561	0.5815711854	54	ascending_p	method-specific
+LumA	T_NK	EPIC	primary	0.6229214955	-0.6229214955	5	1	1	54	ascending_p	method-specific
+LumA	B	EPIC	primary	0.8719319553	-0.8719319553	9	1	1	54	ascending_p	method-specific
+LumA	Plasma	EPIC	primary	0.4311517893	-0.4311517893	3	1	1	54	ascending_p	method-specific
+LumA	Myeloid	EPIC	primary	0.784553283	-0.784553283	7	1	1	54	ascending_p	method-specific
+LumA	Fibroblast	EPIC	primary	0.6662299989	-0.6662299989	6	1	1	54	ascending_p	method-specific
+LumA	Endothelial	EPIC	primary	0.8575188003	-0.8575188003	8	1	1	54	ascending_p	method-specific
+LumA	Perivascular	EPIC	primary	0.6174621931	-0.6174621931	4	1	1	54	ascending_p	method-specific
+LumB	Malignant	EPIC	primary	0.1540490553	-0.1540490553	3	1	1	54	ascending_p	method-specific
+LumB	NormalEpi	EPIC	primary	0.02135924772	-0.02135924772	1	1	0.8795497607	54	ascending_p	method-specific
+LumB	T_NK	EPIC	primary	0.03803882928	-0.03803882928	2	1	1	54	ascending_p	method-specific
+LumB	B	EPIC	primary	0.4812587618	-0.4812587618	5	1	1	54	ascending_p	method-specific
+LumB	Plasma	EPIC	primary	0.2208289734	-0.2208289734	4	1	1	54	ascending_p	method-specific
+LumB	Myeloid	EPIC	primary	0.9544950041	-0.9544950041	9	1	1	54	ascending_p	method-specific
+LumB	Fibroblast	EPIC	primary	0.6537821506	-0.6537821506	6	1	1	54	ascending_p	method-specific
+LumB	Endothelial	EPIC	primary	0.8280339558	-0.8280339558	7	1	1	54	ascending_p	method-specific
+LumB	Perivascular	EPIC	primary	0.8771973382	-0.8771973382	8	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Malignant	EPIC	primary	0.01100063299	-0.01100063299	1	0.5610322823	0.5815711854	54	ascending_p	method-specific
+LumB_HER2neg	NormalEpi	EPIC	primary	0.283300384	-0.283300384	4	1	1	54	ascending_p	method-specific
+LumB_HER2neg	T_NK	EPIC	primary	0.320776179	-0.320776179	5	1	1	54	ascending_p	method-specific
+LumB_HER2neg	B	EPIC	primary	0.441603396	-0.441603396	6	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Plasma	EPIC	primary	0.1893040306	-0.1893040306	2	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Myeloid	EPIC	primary	0.6029008564	-0.6029008564	7	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Fibroblast	EPIC	primary	0.2091747993	-0.2091747993	3	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Endothelial	EPIC	primary	0.9847820646	-0.9847820646	9	1	1	54	ascending_p	method-specific
+LumB_HER2neg	Perivascular	EPIC	primary	0.9261876772	-0.9261876772	8	1	1	54	ascending_p	method-specific
+HER2	Malignant	EPIC	primary	0.03645982476	-0.03645982476	1	1	1	54	ascending_p	method-specific
+HER2	NormalEpi	EPIC	primary	0.09715480104	-0.09715480104	2	1	1	54	ascending_p	method-specific
+HER2	T_NK	EPIC	primary	0.1279338559	-0.1279338559	3	1	1	54	ascending_p	method-specific
+HER2	B	EPIC	primary	0.5140052583	-0.5140052583	6	1	1	54	ascending_p	method-specific
+HER2	Plasma	EPIC	primary	0.8389615906	-0.8389615906	7	1	1	54	ascending_p	method-specific
+HER2	Myeloid	EPIC	primary	0.2636052096	-0.2636052096	4	1	1	54	ascending_p	method-specific
+HER2	Fibroblast	EPIC	primary	0.4050627299	-0.4050627299	5	1	1	54	ascending_p	method-specific
+HER2	Endothelial	EPIC	primary	0.9120684307	-0.9120684307	8	1	1	54	ascending_p	method-specific
+HER2	Perivascular	EPIC	primary	0.9868666879	-0.9868666879	9	1	1	54	ascending_p	method-specific
+Overall	Malignant	EPIC	all_snps_overall	0.01674856145	-0.01674856145	2	0.1339884916	0.2132151689	9	ascending_p	method-specific
+Overall	NormalEpi	EPIC	all_snps_overall	0.00550666677	-0.00550666677	1	0.04956000093	0.1402036693	9	ascending_p	method-specific
+Overall	T_NK	EPIC	all_snps_overall	0.4383485686	-0.4383485686	4	1	1	9	ascending_p	method-specific
+Overall	B	EPIC	all_snps_overall	0.6983700289	-0.6983700289	7	1	1	9	ascending_p	method-specific
+Overall	Plasma	EPIC	all_snps_overall	0.4178428587	-0.4178428587	3	1	1	9	ascending_p	method-specific
+Overall	Myeloid	EPIC	all_snps_overall	0.8473303849	-0.8473303849	8	1	1	9	ascending_p	method-specific
+Overall	Fibroblast	EPIC	all_snps_overall	0.6838674527	-0.6838674527	6	1	1	9	ascending_p	method-specific
+Overall	Endothelial	EPIC	all_snps_overall	0.9797009833	-0.9797009833	9	1	1	9	ascending_p	method-specific
+Overall	Perivascular	EPIC	all_snps_overall	0.6753725423	-0.6753725423	5	1	1	9	ascending_p	method-specific
