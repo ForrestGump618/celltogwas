@@ -28,6 +28,7 @@ from .io import (
 )
 from .linker import GenomeLinker
 from .models import LinkConfig
+from .ranking import ProgramRanker, program_features
 from .specificity import (
     compute_specificity,
     specificity_summary,
@@ -147,6 +148,10 @@ def build_parser() -> argparse.ArgumentParser:
         _add_gene_arguments(gene_parser)
         if name == "block-gene":
             gene_parser.add_argument(
+                "--magma-raw",
+                help="Optional matched MAGMA 1.10 .genes.raw with NSAMP MAC correlations.",
+            )
+            gene_parser.add_argument(
                 "--exact-p",
                 action="store_true",
                 help="Count all chromosome signs for P, up to 26 chromosomes. CIs use --permutations.",
@@ -158,6 +163,17 @@ def build_parser() -> argparse.ArgumentParser:
             )
             gene_parser.add_argument("--blocks-output", help="Per-chromosome score contributions.")
             gene_parser.set_defaults(permutations=19_999)
+    priority = subparsers.add_parser(
+        "rank-gene", help="Rank cells using a fitted model. No P values."
+    )
+    priority.add_argument("--genes", required=True)
+    priority.add_argument("--cell-types", required=True, nargs="+")
+    priority.add_argument("--covariates", nargs="+", default=[])
+    priority.add_argument("--output", required=True)
+    priority.add_argument("--report")
+    priority.add_argument(
+        "--model", required=True, help="ProgramRanker JSON from validation.evaluate_ranking."
+    )
     return parser
 
 
@@ -480,6 +496,43 @@ def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
     try:
+        if args.command == "rank-gene":
+            model_path = Path(args.model)
+            payload = json.loads(model_path.read_text(encoding="utf-8"))
+            try:
+                if payload["schema"] != "celltogwas-priority-v1":
+                    raise ValueError("Unsupported ranker schema.")
+                model = ProgramRanker(**payload["model"])
+                if (
+                    len(model.features) != len(model.coefficients)
+                    or not np.isfinite(np.asarray(model.coefficients, dtype=float)).all()
+                ):
+                    raise ValueError("Invalid ranker coefficients.")
+            except (KeyError, TypeError) as error:
+                raise ValueError("Malformed ranker file.") from error
+            features = program_features(
+                read_table(args.genes), cell_types=args.cell_types, covariates=args.covariates
+            )
+            priority = model.score(features).sort_values(ascending=False, kind="stable")
+            table = priority.to_frame()
+            table["rank"] = priority.rank(ascending=False)
+            write_table(table.reset_index(), args.output)
+            if args.report:
+                write_json(
+                    {
+                        "version": __version__,
+                        "command": args.command,
+                        "model_sha256": file_sha256(model_path),
+                        "input_sha256": file_sha256(args.genes),
+                        "runtime": _runtime_payload(),
+                        "cell_types": args.cell_types,
+                        "covariates": args.covariates,
+                        "training_families": model.training_families,
+                        "interpretation": "Exploratory priority only. No P values.",
+                    },
+                    args.report,
+                )
+            return 0
         if args.command in {"adaptive-gene", "block-gene"}:
             runner = (
                 run_block_gene_enrichment
@@ -493,7 +546,11 @@ def main(argv: list[str] | None = None) -> int:
                 n_permutations=args.permutations,
                 random_state=args.seed,
                 **(
-                    {"exact_p": args.exact_p, "correlation_bp": args.correlation_bp}
+                    {
+                        "exact_p": args.exact_p,
+                        "correlation_bp": args.correlation_bp,
+                        "magma_raw": args.magma_raw,
+                    }
                     if args.command == "block-gene"
                     else {}
                 ),

@@ -8,14 +8,17 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+from ._magma import read_correlations, whiten
 from ._sign import exact_p as _exact_p
 from .adaptive import _holm, _integer
 from .enrichment import benjamini_hochberg
 from .interval import normalize_chromosome
+from .io import file_sha256
 
 _KERNELS = ("linear", "bounded", "quadratic", "top10", "tail")
 _MIX = np.array([0.35, 0.20, 0.15, 0.15, 0.15])
@@ -158,6 +161,7 @@ def run_block_gene_enrichment(
     random_state: int = 13,
     exact_p: bool = False,
     correlation_bp: float | None = None,
+    magma_raw: str | Path | None = None,
 ) -> BlockResult:
     """Test a pre-specified mixture of five directional scores.
 
@@ -167,6 +171,8 @@ def run_block_gene_enrichment(
     exact_p counts the full orbit up to 26 chromosomes. CI precision still
     uses n_permutations. Optional correlation_bp specifies a fixed distance
     scale for working Markov whitening, not reference LD.
+    magma_raw optionally supplies matched gene correlations instead of a
+    distance model. Its v1.10 gene IDs, chromosomes and Z values must match.
     """
     _integer(n_permutations, "n_permutations", 19)
     _integer(random_state, "random_state", 0)
@@ -180,6 +186,9 @@ def run_block_gene_enrichment(
         raise ValueError("Supply lists of cell types and covariates.")
     cells, covars = list(cell_types), list(covariates)
     frame = _prepare(genes, cells, covars)
+    if magma_raw is not None and correlation_bp is not None:
+        raise ValueError("Choose either magma_raw or correlation_bp.")
+    matrices = read_correlations(magma_raw, frame) if magma_raw is not None else None
     weights = frame[cells].to_numpy(dtype=float)
     maximum = weights.max(axis=0)
     w = _divide(weights, maximum)
@@ -192,6 +201,9 @@ def run_block_gene_enrichment(
         cov = cov - cov[0]
         design = np.column_stack([np.ones(len(rows)), cov - cov.mean(axis=0)])
         block = values[rows]
+        reference = {}
+        if matrices is not None:
+            design, block, reference = whiten(matrices.pop(chrom), design, block)
         if correlation_bp is not None:
             # Positive definite Markov covariance with transition depending
             # only on genomic distance. Apply the same filter to the intercept.
@@ -203,7 +215,7 @@ def run_block_gene_enrichment(
         score, info = _score(residual)
         scores.append(score)
         information.append(info)
-        chromosomes.append({"chrom": str(chrom), "n_genes": len(rows), "rank": rank})
+        chromosomes.append({"chrom": str(chrom), "n_genes": len(rows), "rank": rank, **reference})
     scores = np.stack(scores)
     info = np.stack(information)
     if not np.isfinite(scores).all() or not np.isfinite(info).all():
@@ -267,6 +279,7 @@ def run_block_gene_enrichment(
             "ci_configurations": len(subsets),
             "ci_enumerated": exact,
             "correlation_bp": correlation_bp,
+            "magma_raw_sha256": file_sha256(magma_raw) if magma_raw is not None else None,
             "requested_permutations": n_permutations,
             "random_state": random_state,
             "resolution": 1 / n_configurations,

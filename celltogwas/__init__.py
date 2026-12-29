@@ -48,6 +48,7 @@ from .legacy import (
 )
 from .linker import GenomeLinker
 from .models import GeneAnnotation, LinkConfig
+from .ranking import ProgramRanker, fit_program_ranker, program_features
 from .specificity import (
     compute_specificity,
     specificity_matrix,
@@ -67,6 +68,7 @@ __all__ = [
     "InputFormatError",
     "LinkConfig",
     "LinkageError",
+    "ProgramRanker",
     "WeightedIntervalIndex",
     "__version__",
     "benjamini_hochberg",
@@ -78,6 +80,7 @@ __all__ = [
     "compute_specificity",
     "extract_gene_info",
     "file_sha256",
+    "fit_program_ranker",
     "gwas_annotaion",
     "gwas_annotation",
     "load_expression_matrix",
@@ -86,6 +89,7 @@ __all__ = [
     "load_regulatory_bed",
     "merge_intervals",
     "normalize_chromosome",
+    "program_features",
     "read_table",
     "run_enrichment",
     "run_adaptive_gene_enrichment",
